@@ -52,11 +52,11 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | -0 | 1 | 1 | agree |
 | `default` | inf | 0 | 0 | agree |
 | `default` | -inf | 0 | 0 | agree |
-| `default` | nan | 1 | 0 | **differ** |
+| `default` | nan | 0 | 0 | agree |
 | `default` | 1.1754944e-38 | 1 | 1 | agree |
 | `default` | -1.1754944e-38 | 1 | 1 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on WORMHOLE_B0 · tt-metal `87f9a228a06` · ttnn `0.83.0` · run `20261205T024234`_
 
 ![ULP error — hardtanh_bw default](../../../charts/wh/bf16/hardtanh_bw_default_ulp.svg)
 

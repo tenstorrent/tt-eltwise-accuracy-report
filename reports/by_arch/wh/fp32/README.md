@@ -93,7 +93,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [hardsigmoid](hardsigmoid.md) | `default` | 4.89e+06 ⚠ | 3e+03 | 2.25 | 3.97e-08 | 768 |
 | [hardsigmoid_bw](hardsigmoid_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 5058 |
 | [hardswish](hardswish.md) | `default` | 7.34e+06 ⚠ | 1.41e+03 | 2.36 | 2.38e-07 | 828 ±9% |
-| [hardswish_bw](hardswish_bw.md) | `default` | 1.41e+10 ⚠ | 6e+06 | 0.00133 | 0.5 | 7117 |
+| [hardswish_bw](hardswish_bw.md) | `default` | 5.59e+06 ⚠ | 3.23e+03 | 1.12 | 7.95e-08 | 7117 |
 | [hardtanh](hardtanh.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 769 |
 | [hardtanh_bw](hardtanh_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 4273 |
 | [heaviside](heaviside.md) | `value=0.0` | 0 | 0 | 3.39e+38 | 0 | 775 |
@@ -198,7 +198,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 |  | `exponent=1.0` | 0 | 0 | 8.28e+34 | 0 | 1831 |
 |  | `exponent=2.0` | 0.879 | 0.609 | 8.28e+34 | 1.69e+31 | 1835 |
 | [rsqrt](rsqrt.md) | `default` | 1.12 | 0.834 | 3.39e+38 | 6.13e+11 | 844 |
-| [rsqrt_bw](rsqrt_bw.md) | `default` | 6.76 | 4.26 | nowhere | 6.86e+31 | 11899 |
+| [rsqrt_bw](rsqrt_bw.md) | `default` | 4.11 | 3.07 | nowhere | 4.02e+31 | 11899 |
 | [rsub](rsub.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 987 |
 | [rsub_](rsub_.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 1003 |
 | [selu](selu.md) | `default` | 51.3 | 26.3 | nowhere | 3.46e+32 | 961 |
@@ -253,6 +253,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 | Op | Why |
 |----|-----|
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
+| `rdiv_bw/scalar2.0` | TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar' |
+| `rpow_bw/exponent2.0` | TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent' |
 | `softcap` | TT_FATAL @ ttnn/cpp/ttnn/operations/eltwise/unary/device/unary_device_operation.cpp:71: input_tensor.device()->arch() == tt::ARCH::BLACKHOLE |
 
 

@@ -32,7 +32,7 @@ Charts show ULP (units in last place) error across the full input range.
 
 ## Returning inf or zero where a value exists
 
-130 variants across 43 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
+125 variants across 42 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
 
 | Op | Parameters | Where | Points | Share |
 |---|---|---|---|---|
@@ -82,7 +82,6 @@ Charts show ULP (units in last place) error across the full input range.
 | [`softsign`](by_op/softsign/README.md) | `default` | wh bf16 | 510 of 65,024 | 0.8% |
 | [`softsign`](by_op/softsign/README.md) | `default` | wh fp32 | 510 of 65,024 | 0.8% |
 | [`reciprocal_bw`](by_op/reciprocal_bw/README.md) | `default` | bh fp32 | 256 of 48,386 | 0.5% |
-| [`reciprocal_bw`](by_op/reciprocal_bw/README.md) | `default` | wh bf16 | 254 of 48,386 | 0.5% |
 | [`reciprocal_bw`](by_op/reciprocal_bw/README.md) | `default` | wh fp32 | 254 of 48,386 | 0.5% |
 | [`digamma_bw`](by_op/digamma_bw/README.md) | `default` | bh bf16 | 263 of 64,769 | 0.4% |
 | [`digamma_bw`](by_op/digamma_bw/README.md) | `default` | wh bf16 | 263 of 64,769 | 0.4% |
@@ -92,17 +91,14 @@ Charts show ULP (units in last place) error across the full input range.
 | [`digamma_bw`](by_op/digamma_bw/README.md) | `default` | bh fp32 | 257 of 64,769 | 0.4% |
 | [`rdiv`](by_op/rdiv/README.md) | `value=2.0` | wh fp32 | 256 of 64,770 | 0.4% |
 | [`digamma_bw`](by_op/digamma_bw/README.md) | `default` | wh fp32 | 255 of 64,769 | 0.4% |
-| [`rsqrt_bw`](by_op/rsqrt_bw/README.md) | `default` | wh bf16 | 75 of 21,665 | 0.3% |
 | [`rsqrt_bw`](by_op/rsqrt_bw/README.md) | `default` | bh fp32 | 75 of 21,666 | 0.3% |
 | [`rsqrt_bw`](by_op/rsqrt_bw/README.md) | `default` | wh fp32 | 75 of 21,666 | 0.3% |
 | [`gelu`](by_op/gelu/README.md) | `fast_approx` | bh bf16 | 198 of 65,024 | 0.3% |
 | [`gelu`](by_op/gelu/README.md) | `fast_approx` | wh bf16 | 198 of 65,024 | 0.3% |
 | [`gelu`](by_op/gelu/README.md) | `fast_approx` | bh fp32 | 197 of 65,024 | 0.3% |
 | [`gelu`](by_op/gelu/README.md) | `fast_approx` | wh fp32 | 197 of 65,024 | 0.3% |
-| [`sigmoid_bw`](by_op/sigmoid_bw/README.md) | `default` | wh bf16 | 141 of 65,024 | 0.2% |
 | [`sigmoid_bw`](by_op/sigmoid_bw/README.md) | `default` | bh fp32 | 140 of 65,024 | 0.2% |
 | [`sigmoid_bw`](by_op/sigmoid_bw/README.md) | `default` | wh fp32 | 140 of 65,024 | 0.2% |
-| [`log2_bw`](by_op/log2_bw/README.md) | `default` | wh bf16 | 116 of 64,626 | 0.2% |
 | [`log2_bw`](by_op/log2_bw/README.md) | `default` | bh fp32 | 112 of 64,626 | 0.2% |
 | [`log2_bw`](by_op/log2_bw/README.md) | `default` | wh fp32 | 112 of 64,626 | 0.2% |
 | [`gelu`](by_op/gelu/README.md) | `default` | bh bf16 | 86 of 65,024 | 0.1% |
@@ -122,11 +118,9 @@ Charts show ULP (units in last place) error across the full input range.
 | [`silu`](by_op/silu/README.md) | `default` | bh fp32 | 9 of 65,024 | 0.0% |
 | [`silu`](by_op/silu/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
 | [`silu_bw`](by_op/silu_bw/README.md) | `default` | bh fp32 | 9 of 65,024 | 0.0% |
-| [`silu_bw`](by_op/silu_bw/README.md) | `default` | wh bf16 | 9 of 65,024 | 0.0% |
 | [`silu_bw`](by_op/silu_bw/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
 | [`swish`](by_op/swish/README.md) | `default` | bh fp32 | 9 of 65,024 | 0.0% |
 | [`swish`](by_op/swish/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
-| [`i0_bw`](by_op/i0_bw/README.md) | `default` | wh bf16 | 4 of 33,904 | 0.0% |
 | [`softplus`](by_op/softplus/README.md) | `default` | bh fp32 | 5 of 65,024 | 0.0% |
 | [`softplus`](by_op/softplus/README.md) | `default` | wh fp32 | 5 of 65,024 | 0.0% |
 | [`atanh`](by_op/atanh/README.md) | `default` | bh bf16 | 2 of 32,256 | 0.0% |
@@ -138,10 +132,13 @@ Charts show ULP (units in last place) error across the full input range.
 | [`atan_bw`](by_op/atan_bw/README.md) | `default` | bh fp32 | 2 of 48,386 | 0.0% |
 | [`atanh_bw`](by_op/atanh_bw/README.md) | `default` | bh bf16 | 2 of 48,386 | 0.0% |
 | [`atanh_bw`](by_op/atanh_bw/README.md) | `default` | bh fp32 | 2 of 48,386 | 0.0% |
+| [`atanh_bw`](by_op/atanh_bw/README.md) | `default` | wh bf16 | 2 of 48,386 | 0.0% |
 | [`log1p_bw`](by_op/log1p_bw/README.md) | `default` | bh bf16 | 2 of 64,514 | 0.0% |
 | [`log1p_bw`](by_op/log1p_bw/README.md) | `default` | bh fp32 | 2 of 64,514 | 0.0% |
+| [`log1p_bw`](by_op/log1p_bw/README.md) | `default` | wh bf16 | 2 of 64,514 | 0.0% |
 | [`log_bw`](by_op/log_bw/README.md) | `default` | bh bf16 | 2 of 64,514 | 0.0% |
 | [`log_bw`](by_op/log_bw/README.md) | `default` | bh fp32 | 2 of 64,514 | 0.0% |
+| [`log_bw`](by_op/log_bw/README.md) | `default` | wh bf16 | 2 of 64,514 | 0.0% |
 | [`reciprocal`](by_op/reciprocal/README.md) | `default` | bh bf16 | 2 of 64,514 | 0.0% |
 | [`reciprocal`](by_op/reciprocal/README.md) | `default` | bh fp32 | 2 of 64,514 | 0.0% |
 | [`atan`](by_op/atan/README.md) | `default` | bh bf16 | 2 of 65,024 | 0.0% |
@@ -152,7 +149,6 @@ Charts show ULP (units in last place) error across the full input range.
 | [`tanh`](by_op/tanh/README.md) | `default` | bh bf16 | 2 of 65,024 | 0.0% |
 | [`tanh`](by_op/tanh/README.md) | `default` | wh bf16 | 2 of 65,024 | 0.0% |
 | [`exp2_bw`](by_op/exp2_bw/README.md) | `default` | bh fp32 | 1 of 49,537 | 0.0% |
-| [`exp2_bw`](by_op/exp2_bw/README.md) | `default` | wh bf16 | 1 of 49,537 | 0.0% |
 | [`exp2_bw`](by_op/exp2_bw/README.md) | `default` | wh fp32 | 1 of 49,537 | 0.0% |
 | [`polygamma`](by_op/polygamma/README.md) | `k=1` | bh fp32 | 1 of 49,922 | 0.0% |
 | [`polygamma`](by_op/polygamma/README.md) | `k=2` | bh bf16 | 1 of 49,922 | 0.0% |
@@ -164,7 +160,6 @@ Charts show ULP (units in last place) error across the full input range.
 | [`prelu`](by_op/prelu/README.md) | `weight=0.25` | bh bf16 | 1 of 65,024 | 0.0% |
 | [`prelu`](by_op/prelu/README.md) | `weight=0.25` | wh bf16 | 1 of 65,024 | 0.0% |
 | [`selu_bw`](by_op/selu_bw/README.md) | `default` | bh fp32 | 1 of 65,024 | 0.0% |
-| [`selu_bw`](by_op/selu_bw/README.md) | `default` | wh bf16 | 1 of 65,024 | 0.0% |
 | [`selu_bw`](by_op/selu_bw/README.md) | `default` | wh fp32 | 1 of 65,024 | 0.0% |
 
 ---
