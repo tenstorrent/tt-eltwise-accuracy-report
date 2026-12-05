@@ -12,7 +12,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [abs](abs.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 193 |
 | [abs_bw](abs_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 598 ±6% |
 | [acos](acos.md) | `default` | 0.5 | 0 | 1 | 0.0078 | 294 ±11% |
-| [acos_bw](acos_bw.md) | `default` | 2.7 | 0.744 | 0.949 | 0.0422 | 3536 |
+| [acos_bw](acos_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 3536 |
 | [acosh](acosh.md) | `default` | 1.41 | 0.596 | 3.39e+38 | 0.25 | 366 |
 | [acosh_bw](acosh_bw.md) | `default` | 3.07 | 0.64 | 1.03 | 0.048 | 4053 |
 | [add](add.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 253 |
@@ -21,20 +21,20 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [addcdiv](addcdiv.md) | `default` | 2.11e+06 ⚠ | 2.35e+03 | n/a | 6.65e+35 | 327 |
 | [addcmul](addcmul.md) | `default` | 126 | 19.4 | n/a | 6.65e+35 | 330 |
 | [asin](asin.md) | `default` | 0.499 | 0 | nowhere | 0.00374 | 282 |
-| [asin_bw](asin_bw.md) | `default` | 2.7 | 0.702 | 0.949 | 0.0422 | 3446 |
+| [asin_bw](asin_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 3446 |
 | [asinh](asinh.md) | `default` | 1.32 | 0.615 | 3.39e+38 | 0.25 | 501 |
-| [asinh_bw](asinh_bw.md) | `default` | 1.2 | 0.638 | 1.84e+19 | 0.00468 | 583 ±37% |
+| [asinh_bw](asinh_bw.md) | `default` | 0.5 | 0.5 | 1.84e+19 | 0.00195 | 583 ±37% |
 | [atan](atan.md) | `default` | 0.527 | 0.513 | nowhere | 0.00395 | 209 |
 | [atan2](atan2.md) | `default` | 1.91 | 1.7 | n/a | 0.0089 | 261 |
 | [atan2_bw](atan2_bw.md) | `default` | 248 | 3.94 | n/a | 4.47e+18 | 2515 ±11% |
 | [atan_bw](atan_bw.md) | `default` | 2.23 | 0.767 | 0.23 | 0.00869 | 639 ±16% |
 | [atanh](atanh.md) | `default` | 2.08 | 0.995 | nowhere | 0.00907 | 276 ±9% |
-| [atanh_bw](atanh_bw.md) | `default` | 7.76 | 0.885 | 0.918 | 0.289 | 3846 |
+| [atanh_bw](atanh_bw.md) | `default` | 0.5 | 0 | 9.19e+18 | 0.25 | 3846 |
 | [bias_gelu_](bias_gelu_.md) | `default` | 179 | 86.3 | n/a | 7.48e+35 | 248 |
 | [cbrt](cbrt.md) | `default` | 0.507 | 0.502 | 3.39e+38 | 1.74e+10 | 221 ±8% |
 | [ceil](ceil.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 197 ±10% |
 | [celu](celu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 201 ±11% |
-| [celu_bw](celu_bw.md) | `default` | 0.892 | 0.52 | 3.39e+38 | 0.00355 | 1275 |
+| [celu_bw](celu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 1275 |
 | [clamp](clamp.md) | `min=-1.0,max=1.0` | 0 | 0 | 3.39e+38 | 0 | 205 ±25% |
 |  | `min=0.0,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 202 ±6% |
 |  | `min=1.0,max=-1.0` | 0 | 0 | 3.39e+38 | 0 | 195 |
@@ -46,32 +46,32 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [cos](cos.md) | `default` | 0.552 | 0.552 | 9.99e+05 | 0.00195 | 272 ±23% |
 | [cos_bw](cos_bw.md) | `default` | 2.09e+42 ⚠ | 2.59e+39 | 2.15e+06 | 3.32e+38 | 813 |
 | [cosh](cosh.md) | `default` | 0.501 | 0.501 | 89 | 1.63e+35 | 258 ±8% |
-| [cosh_bw](cosh_bw.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 3080 ±8% |
+| [cosh_bw](cosh_bw.md) | `default` | 0.5 | 0.5 | 89 | 1.63e+35 | 3080 ±8% |
 | [deg2rad](deg2rad.md) | `default` | 0.998 | 0.744 | 6.7e-37 | 3.95e+34 | 195 |
 | [digamma](digamma.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 399 ±12% |
-| [digamma_bw](digamma_bw.md) | `default` | 1.02e+08 ⚠ | 1.36e+04 | 1 | 6.44e+36 | 3179 |
+| [digamma_bw](digamma_bw.md) | `default` | 1.02e+08 ⚠ | 1.36e+04 | 0.996 | 6.44e+36 | 3179 |
 | [div](div.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 253 ±19% |
 | [div_bw](div_bw.md) | `default` | 85.3 | 85.3 | n/a | 2.84e+37 | 4894 |
 | [div_no_nan](div_no_nan.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 666 |
 | [divide](divide.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 261 ±28% |
 | [divide_](divide_.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 255 ±9% |
 | [elu](elu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 192 |
-| [elu_bw](elu_bw.md) | `default` | 0.892 | 0.52 | 3.39e+38 | 0.00355 | 1285 |
+| [elu_bw](elu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 1285 |
 | [eq_](eq_.md) | `default` | 0 | 0 | n/a | 0 | 246 |
 | [eqz](eqz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 196 ±16% |
 | [erf](erf.md) | `default` | 1.06 | 0.771 | 3.39e+38 | 0.00362 | 193 ±12% |
-| [erf_bw](erf_bw.md) | `default` | 70.5 | 3.04 | 1.38 | 0.0108 | 1144 |
+| [erf_bw](erf_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 0.00389 | 1144 |
 | [erfc](erfc.md) | `default` | 3.2e+28 ⚠ | 3.23e+24 | 2.5 | 0.0108 | 319 |
 | [erfc_bw](erfc_bw.md) | `default` | 70.5 | 3.04 | 1.38 | 0.0108 | 1140 |
 | [erfinv](erfinv.md) | `default` | 121 | 6.34 | 1.31e-38 | 0.0092 | 356 ±29% |
-| [erfinv_bw](erfinv_bw.md) | `default` | 8.91 | 1.2 | 0.859 | 2.23 | 3621 |
+| [erfinv_bw](erfinv_bw.md) | `default` | 0.501 | 0.501 | 0.996 | 0.0304 | 3621 |
 | [exp](exp.md) | `default` | 0.892 | 0.556 | 3.39e+38 | 4.85e+35 | 204 ±8% |
 |  | `fast_approx` | 6.08 | 3.05 | nowhere | 5.5e+36 | 198 |
 | [exp2](exp2.md) | `default` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 231 ±13% |
-| [exp2_bw](exp2_bw.md) | `default` | 1.89 | 0.942 | 128 | 6.29e+35 | 820 |
-| [exp_bw](exp_bw.md) | `default` | 0.892 | 0.556 | 3.39e+38 | 4.85e+35 | 600 ±6% |
+| [exp2_bw](exp2_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 5.92e+35 | 820 |
+| [exp_bw](exp_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 3.25e+35 | 600 ±6% |
 | [expm1](expm1.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.25e+35 | 251 ±7% |
-| [expm1_bw](expm1_bw.md) | `default` | 34 | 0.695 | 33.2 | 4.85e+35 | 814 |
+| [expm1_bw](expm1_bw.md) | `default` | 34 | 11 | 33.5 | 3.25e+35 | 814 |
 | [floor](floor.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 ±21% |
 | [floor_div](floor_div.md) | `default` | 64 | 42 | n/a | 1 | 1178 |
 | [fmod](fmod.md) | `default` | 9.14e+35 ⚠ | 8.94e+34 | n/a | 4.31e+31 | 261 ±5% |
@@ -89,7 +89,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [hardsigmoid](hardsigmoid.md) | `default` | 1 | 0.557 | 3.39e+38 | 0.00389 | 191 ±13% |
 | [hardsigmoid_bw](hardsigmoid_bw.md) | `default` | 0.333 | 0 | 3.39e+38 | 0.000326 | 1183 |
 | [hardswish](hardswish.md) | `default` | 2.14 | 0.94 | 2.33e-38 | 0.0163 | 212 ±5% |
-| [hardswish_bw](hardswish_bw.md) | `default` | 85.3 | 2.1 | 1.12 | 0.5 | 1655 |
+| [hardswish_bw](hardswish_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0026 | 1655 |
 | [hardtanh](hardtanh.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 ±6% |
 | [hardtanh_bw](hardtanh_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 988 |
 | [heaviside](heaviside.md) | `value=0.0` | 0 | 0 | 3.39e+38 | 0 | 203 ±646% |
@@ -98,7 +98,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [hypot](hypot.md) | `default` | 52.7 | 1.64 | n/a | 8.02e+16 | 271 ±10% |
 | [hypot_bw](hypot_bw.md) | `default` | 74.6 | 2.27 | n/a | 0.292 | 1515 |
 | [i0](i0.md) | `default` | 255 | 56.3 | 13.6 | 2.28e+38 | 173 ±6% |
-| [i0_bw](i0_bw.md) | `default` | 218 | 8.58 | 2.33e-38 | 2.16e+38 | 849 |
+| [i0_bw](i0_bw.md) | `default` | 0.878 | 0.592 | 91.5 | 1.26e+35 | 849 |
 | [i1](i1.md) | `default` | 0.858 | 0.589 | 2.33e-38 | 4.9e+34 | 442 ±6% |
 | [identity](identity.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±8% |
 | [isclose](isclose.md) | `default` | 0 | 0 | n/a | 0 | 262 |
@@ -122,14 +122,14 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [lgamma_bw](lgamma_bw.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 800 |
 | [log](log.md) | `default` | 0.78 | 0.534 | 3.39e+38 | 0.25 | 239 |
 | [log10](log10.md) | `default` | 0.785 | 0.543 | 3.39e+38 | 0.125 | 252 |
-| [log10_bw](log10_bw.md) | `default` | 1.74 | 0.803 | 3.69e+37 | 2.24e+35 | 2427 |
+| [log10_bw](log10_bw.md) | `default` | 0.497 | 0 | 3.69e+37 | 8.26e+34 | 2427 |
 | [log1p](log1p.md) | `default` | 0.931 | 0.57 | 3.39e+38 | 0.25 | 257 |
-| [log1p_bw](log1p_bw.md) | `default` | 1.42 | 0.744 | 8.47e+37 | 0.167 | 2421 |
+| [log1p_bw](log1p_bw.md) | `default` | 0.5 | 0 | 8.47e+37 | 0.167 | 2421 |
 | [log2](log2.md) | `default` | 0.766 | 0.542 | 3.39e+38 | 0.248 | 256 |
-| [log2_bw](log2_bw.md) | `default` | 1.51 | 0.847 | nowhere | 5.03e+35 | 2434 ±17% |
+| [log2_bw](log2_bw.md) | `default` | 0.498 | 0 | 1.22e+38 | 3.31e+35 | 2434 ±17% |
 | [log_bw](log_bw.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 1849 |
 | [log_sigmoid](log_sigmoid.md) | `default` | 6.39 | 1.38 | 0.426 | 0.0215 | 235 |
-| [log_sigmoid_bw](log_sigmoid_bw.md) | `default` | 1.71 | 0.722 | 3.39e+38 | 0.00528 | 2708 |
+| [log_sigmoid_bw](log_sigmoid_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 2708 |
 | [logaddexp2_](logaddexp2_.md) | `default` | 6.87e+10 ⚠ | 2.05e+06 | n/a | 1 | 385 ±9% |
 | [logaddexp2_bw](logaddexp2_bw.md) | `default` | 41.4 | 3.6 | n/a | 0.00504 | 2510 |
 | [logaddexp_](logaddexp_.md) | `default` | 2.22e+05 ⚠ | 44.7 | n/a | 1 | 307 |
@@ -140,7 +140,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [logical_or_](logical_or_.md) | `default` | 0 | 0 | n/a | 0 | 264 ±17% |
 | [logical_xor_](logical_xor_.md) | `default` | 0 | 0 | n/a | 0 | 254 ±7% |
 | [logit](logit.md) | `default` | 64 | 1.67 | 0.395 | 0.25 | 337 |
-| [logit_bw](logit_bw.md) | `default` | 1.65 | 0.729 | 0.996 | 1.65e+35 | 3204 |
+| [logit_bw](logit_bw.md) | `default` | 0.499 | 0 | 0.996 | 1.65e+35 | 3204 |
 | [logiteps_bw](logiteps_bw.md) | `default` | 1.65 | 0.729 | 0.996 | 1.65e+35 | 3822 |
 | [lt_](lt_.md) | `default` | 0 | 0 | n/a | 0 | 253 |
 | [ltz](ltz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 |
@@ -151,7 +151,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [mse_loss](mse_loss.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 254 ±12% |
 | [mul_bw](mul_bw.md) | `default` | 0 | 0 | n/a | 0 | 650 |
 | [multigammaln](multigammaln.md) | `default` | 724 | 1.67 | 5.55e-17 | 1.77e+36 | 4668 |
-| [multigammaln_bw](multigammaln_bw.md) | `default` | 2.38e+06 ⚠ | 293 | 5.55e-17 | 2.34e+16 | 3815 |
+| [multigammaln_bw](multigammaln_bw.md) | `default` | 97 | 14.6 | 5.59e-17 | 1.23e+16 | 3815 |
 | [multiply](multiply.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 248 ±7% |
 | [multiply_](multiply_.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 246 ±6% |
 | [ne_](ne_.md) | `default` | 0 | 0 | n/a | 0 | 259 ±45% |
@@ -168,7 +168,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [rad2deg](rad2deg.md) | `default` | 0.992 | 0.75 | 5.9e+36 | 1.32e+36 | 198 ±13% |
 | [rdiv](rdiv.md) | `value=2.0` | 0.498 | 0 | 8.47e+37 | 3.31e+35 | 195 ±16% |
 | [reciprocal](reciprocal.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 194 ±18% |
-| [reciprocal_bw](reciprocal_bw.md) | `default` | 1.23 | 0.714 | 5.42e-20 | 4.09e+35 | 2392 |
+| [reciprocal_bw](reciprocal_bw.md) | `default` | 0.498 | 0 | 9.22e+18 | 6.53e+35 | 2392 |
 | [relu](relu.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±7% |
 | [relu6](relu6.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 196 |
 | [relu6_bw](relu6_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 1850 ±6% |
@@ -183,31 +183,31 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 |  | `exponent=1.0` | 0 | 0 | 3.39e+38 | 0 | 387 ±14% |
 |  | `exponent=2.0` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 380 ±7% |
 | [rsqrt](rsqrt.md) | `default` | 0.499 | 0 | 3.39e+38 | 1.8e+16 | 248 ±6% |
-| [rsqrt_bw](rsqrt_bw.md) | `default` | 3.23 | 1.19 | nowhere | 1.56e+36 | 2822 |
+| [rsqrt_bw](rsqrt_bw.md) | `default` | 0.496 | 0 | 1.22e+25 | 6.47e+35 | 2822 |
 | [rsub](rsub.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 248 |
 | [rsub_](rsub_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 255 ±84% |
 | [selu](selu.md) | `default` | 0.5 | 0 | 3.39e+38 | 6.6e+35 | 208 ±250% |
-| [selu_bw](selu_bw.md) | `default` | 2.62 | 1.06 | 0.00443 | 0.0173 | 1470 |
+| [selu_bw](selu_bw.md) | `default` | 0.517 | 0.507 | 3.39e+38 | 0.00398 | 1470 |
 | [sigmoid](sigmoid.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 251 ±7% |
 | [sigmoid_accurate](sigmoid_accurate.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 253 ±5% |
-| [sigmoid_bw](sigmoid_bw.md) | `default` | 127 | 12.7 | 12.4 | 0.000488 | 1053 |
+| [sigmoid_bw](sigmoid_bw.md) | `default` | 47 | 5.9 | 33.2 | 0.000489 | 1053 |
 | [sign](sign.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 ±7% |
 | [signbit](signbit.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 194 ±5% |
 | [silu](silu.md) | `default` | 0.888 | 0.582 | 2.33e-38 | 0.0156 | 168 ±14% |
-| [silu_bw](silu_bw.md) | `default` | 285 | 1.3 | 0.867 | 0.0113 | 1449 |
+| [silu_bw](silu_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0039 | 1449 |
 | [sin](sin.md) | `default` | 0.552 | 0.526 | 9.99e+05 | 0.00195 | 235 ±5% |
 | [sin_bw](sin_bw.md) | `default` | 2.98e+41 ⚠ | 1.39e+39 | 1.07e+06 | 3.32e+38 | 678 |
 | [sinh](sinh.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 186 |
-| [sinh_bw](sinh_bw.md) | `default` | 0.501 | 0.501 | 89 | 1.63e+35 | 2806 |
+| [sinh_bw](sinh_bw.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 2806 |
 | [softcap](softcap.md) | `beta=50.0` | 0.718 | 0.574 | nowhere | 0.166 | 236 |
 | [softplus](softplus.md) | `default` | 0.775 | 0.556 | 5.03 | 0.0155 | 192 ±7% |
-| [softplus_bw](softplus_bw.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 2015 |
+| [softplus_bw](softplus_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 2015 |
 | [softshrink](softshrink.md) | `default` | 1 | 0.948 | 3.39e+38 | 3.28e+04 | 203 |
 | [softshrink_bw](softshrink_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 988 |
 | [softsign](softsign.md) | `default` | 1 | 0.605 | 8.47e+37 | 1 | 196 |
 | [softsign_bw](softsign_bw.md) | `default` | 79 | 3.74 | 0.00391 | 0.0169 | 622 |
 | [sqrt](sqrt.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.6e+16 | 233 ±11% |
-| [sqrt_bw](sqrt_bw.md) | `default` | 1.14 | 0.699 | 3.39e+38 | 2.06e+16 | 3022 |
+| [sqrt_bw](sqrt_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 8.99e+15 | 3022 |
 | [square](square.md) | `default` | 0.5 | 0 | 1.84e+19 | 6.59e+35 | 196 |
 | [square_bw](square_bw.md) | `default` | 0 | 0 | 1.69e+38 | 0 | 613 ±25% |
 | [squared_difference](squared_difference.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 248 ±7% |
@@ -238,6 +238,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 | Op | Why |
 |----|-----|
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
+| `rdiv_bw/scalar2.0` | TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar' |
+| `rpow_bw/exponent2.0` | TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent' |
 
 
 ---

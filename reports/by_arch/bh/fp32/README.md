@@ -89,7 +89,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [hardsigmoid](hardsigmoid.md) | `default` | 4.89e+06 ⚠ | 3e+03 | 2.25 | 3.97e-08 | 352 |
 | [hardsigmoid_bw](hardsigmoid_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 2311 |
 | [hardswish](hardswish.md) | `default` | 7.34e+06 ⚠ | 1.41e+03 | 2.36 | 2.38e-07 | 372 ±6% |
-| [hardswish_bw](hardswish_bw.md) | `default` | 1.41e+10 ⚠ | 6e+06 | 0.00133 | 0.5 | 3253 |
+| [hardswish_bw](hardswish_bw.md) | `default` | 5.59e+06 ⚠ | 3.23e+03 | 1.12 | 7.95e-08 | 3253 |
 | [hardtanh](hardtanh.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 355 |
 | [hardtanh_bw](hardtanh_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 1970 |
 | [heaviside](heaviside.md) | `value=0.0` | 0 | 0 | 3.39e+38 | 0 | 357 |
@@ -183,7 +183,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 |  | `exponent=1.0` | 0 | 0 | 8.28e+34 | 0 | 630 |
 |  | `exponent=2.0` | 0.879 | 0.609 | 8.28e+34 | 1.69e+31 | 631 ±6% |
 | [rsqrt](rsqrt.md) | `default` | 1.12 | 0.834 | 3.39e+38 | 6.13e+11 | 388 |
-| [rsqrt_bw](rsqrt_bw.md) | `default` | 6.21 | 4.15 | nowhere | 6.3e+31 | 5238 |
+| [rsqrt_bw](rsqrt_bw.md) | `default` | 4.11 | 3.07 | nowhere | 4.02e+31 | 5238 |
 | [rsub](rsub.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 481 |
 | [rsub_](rsub_.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 479 |
 | [selu](selu.md) | `default` | 51.3 | 26.3 | nowhere | 3.46e+32 | 433 |
@@ -194,7 +194,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [sign](sign.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 349 ±6% |
 | [signbit](signbit.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 345 |
 | [silu](silu.md) | `default` | 3.61 | 1.78 | 2.01e-05 | 1.85e-06 | 426 ±9% |
-| [silu_bw](silu_bw.md) | `default` | 5.72e+06 ⚠ | 842 | 2.96e-07 | 1.38e-06 | 2804 |
+| [silu_bw](silu_bw.md) | `default` | 5.72e+06 ⚠ | 842 | 2.98e-07 | 1.38e-06 | 2804 |
 | [sin](sin.md) | `default` | 3.36e+07 ⚠ | 3.07e+04 | 28 | 1.91e-06 | 379 |
 | [sin_bw](sin_bw.md) | `default` | 1.24e+52 ⚠ | 3.44e+48 | 92.4 | 3.4e+38 | 1200 |
 | [sinh](sinh.md) | `default` | 2.2 | 1.16 | 0.0155 | 1.82e+31 | 459 |
@@ -237,6 +237,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 | Op | Why |
 |----|-----|
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
+| `rdiv_bw/scalar2.0` | TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar' |
+| `rpow_bw/exponent2.0` | TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent' |
 
 
 ---

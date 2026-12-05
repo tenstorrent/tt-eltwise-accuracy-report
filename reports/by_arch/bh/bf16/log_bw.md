@@ -67,11 +67,11 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | -0 | inf | -inf | **differ** |
 | `default` | inf | 0 | 0 | agree |
 | `default` | -inf | 0 | -0 | **differ** |
-| `default` | nan | 0 | nan | **differ** |
+| `default` | nan | inf | nan | **differ** |
 | `default` | 1.1754944e-38 | 8.507059e+37 | 8.507059e+37 | agree |
 | `default` | -1.1754944e-38 | -8.507059e+37 | -8.507059e+37 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `87f9a228a06` · ttnn `0.83.0` · run `20261205T024307`_
 
 ![ULP error — log_bw default](../../../charts/bh/bf16/log_bw_default_ulp.svg)
 
