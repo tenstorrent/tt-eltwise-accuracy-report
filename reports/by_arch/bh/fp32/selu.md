@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | 1.2350919e-38 | 1.2350931e-38 | **differ** |
 | `default` | -1.1754944e-38 | -2.0666298e-38 | -2.0666358e-38 | **differ** |
 
-_Measured on BLACKHOLE · tt-metal `87f9a228a06` · ttnn `0.83.0` · run `20261205T024422`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ![ULP error — selu default](../../../charts/bh/fp32/selu_default_ulp.svg)
 

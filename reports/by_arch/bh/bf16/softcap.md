@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `beta=50.0` | 1.1754944e-38 | 0 | 1.1754944e-38 | **differ** |
 | `beta=50.0` | -1.1754944e-38 | 0 | -1.1754944e-38 | **differ** |
 
-_Measured on BLACKHOLE · tt-metal `87f9a228a06` · ttnn `0.83.0` · run `20261205T024422`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ![ULP error — softcap beta=50.0](../../../charts/bh/bf16/softcap_beta50.0_ulp.svg)
 
