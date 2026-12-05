@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | -38 | -38 | agree |
 | `default` | -1.1754944e-38 | inf | nan | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `87f9a228a06` · ttnn `0.83.0` · run `20261205T024422`_
 
 ![ULP error — log10 default](../../../charts/bh/bf16/log10_default_ulp.svg)
 
