@@ -22,17 +22,17 @@ Charts show ULP (units in last place) error across the full input range.
 | Metric | Count |
 |--------|-------|
 | Architectures measured | 2 |
-| Unique ops measured | 208 |
-| Blackhole (BH) bfloat16 ops | 208 |
-| Blackhole (BH) float32 ops | 207 |
-| Wormhole (WH) bfloat16 ops | 191 |
-| Wormhole (WH) float32 ops | 191 |
+| Unique ops measured | 193 |
+| Blackhole (BH) bfloat16 ops | 192 |
+| Blackhole (BH) float32 ops | 191 |
+| Wormhole (WH) bfloat16 ops | 192 |
+| Wormhole (WH) float32 ops | 192 |
 
 ---
 
 ## Returning inf or zero where a value exists
 
-119 variants across 41 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
+115 variants across 39 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
 
 | Op | Parameters | Where | Points | Share |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Charts show ULP (units in last place) error across the full input range.
 | [`erfinv`](by_op/erfinv/README.md) | `default` | bh fp32 | 29,420 of 32,256 | 91.2% |
 | [`erfinv`](by_op/erfinv/README.md) | `default` | wh fp32 | 29,420 of 32,256 | 91.2% |
 | [`i1`](by_op/i1/README.md) | `default` | bh bf16 | 31,120 of 65,024 | 47.9% |
+| [`i1`](by_op/i1/README.md) | `default` | wh bf16 | 31,120 of 65,024 | 47.9% |
 | [`tan_bw`](by_op/tan_bw/README.md) | `default` | bh bf16 | 22,782 of 65,024 | 35.0% |
 | [`sin_bw`](by_op/sin_bw/README.md) | `default` | bh bf16 | 21,284 of 65,024 | 32.7% |
 | [`sin_bw`](by_op/sin_bw/README.md) | `default` | wh bf16 | 21,284 of 65,024 | 32.7% |
@@ -69,10 +70,7 @@ Charts show ULP (units in last place) error across the full input range.
 | [`tan_bw`](by_op/tan_bw/README.md) | `default` | wh bf16 | 12,184 of 65,024 | 18.7% |
 | [`multigammaln`](by_op/multigammaln/README.md) | `default` | bh fp32 | 7,422 of 50,376 | 14.7% |
 | [`multigammaln`](by_op/multigammaln/README.md) | `default` | wh fp32 | 7,422 of 50,376 | 14.7% |
-| [`rpow`](by_op/rpow/README.md) | `exponent=1.0` | wh fp32 | 1,536 of 49,536 | 3.1% |
-| [`rpow`](by_op/rpow/README.md) | `exponent=2.0` | wh fp32 | 1,536 of 49,536 | 3.1% |
 | [`softcap`](by_op/softcap/README.md) | `beta=50.0` | bh bf16 | 1,426 of 65,024 | 2.2% |
-| [`softplus`](by_op/softplus/README.md) | `default` | wh bf16 | 526 of 65,024 | 0.8% |
 | [`softsign`](by_op/softsign/README.md) | `default` | bh bf16 | 512 of 65,024 | 0.8% |
 | [`softsign`](by_op/softsign/README.md) | `default` | bh fp32 | 512 of 65,024 | 0.8% |
 | [`softsign`](by_op/softsign/README.md) | `default` | wh bf16 | 510 of 65,024 | 0.8% |
@@ -117,11 +115,9 @@ Charts show ULP (units in last place) error across the full input range.
 | [`silu_bw`](by_op/silu_bw/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
 | [`swish`](by_op/swish/README.md) | `default` | bh fp32 | 9 of 65,024 | 0.0% |
 | [`swish`](by_op/swish/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
-| [`softplus`](by_op/softplus/README.md) | `default` | wh fp32 | 5 of 65,024 | 0.0% |
 | [`atanh`](by_op/atanh/README.md) | `default` | bh bf16 | 2 of 32,256 | 0.0% |
 | [`atanh`](by_op/atanh/README.md) | `default` | wh bf16 | 2 of 32,256 | 0.0% |
 | [`asin`](by_op/asin/README.md) | `default` | bh bf16 | 2 of 32,258 | 0.0% |
-| [`i1`](by_op/i1/README.md) | `default` | wh bf16 | 4 of 65,024 | 0.0% |
 | [`atan_bw`](by_op/atan_bw/README.md) | `default` | bh bf16 | 2 of 48,386 | 0.0% |
 | [`atan_bw`](by_op/atan_bw/README.md) | `default` | bh fp32 | 2 of 48,386 | 0.0% |
 | [`atanh_bw`](by_op/atanh_bw/README.md) | `default` | bh bf16 | 2 of 48,386 | 0.0% |
