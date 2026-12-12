@@ -9,217 +9,232 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 
 | Op | Parameters | Max ULP | Mean ULP | Accurate to \|x\| | Max abs error | µs |
 |----|------------|---------|----------|-----------------|---------------|----|
-| [abs](abs.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 185 |
-| [abs_bw](abs_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 454 ±10% |
-| [acos](acos.md) | `default` | 0.5 | 0 | 1 | 0.0078 | 233 |
-| [acos_bw](acos_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 482 |
-| [acosh](acosh.md) | `default` | 1.41 | 0.596 | 3.39e+38 | 0.25 | 321 |
-| [acosh_bw](acosh_bw.md) | `default` | 3.07 | 0.64 | 1.03 | 0.048 | 3969 |
-| [add](add.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 242 |
-| [add_](add_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 239 |
-| [addalpha](addalpha.md) | `alpha=2.0` | 254 | 2 | n/a | 3.38e+38 | 245 |
-| [addcdiv](addcdiv.md) | `default` | 2.11e+06 ⚠ | 2.35e+03 | n/a | 6.65e+35 | 386 ±5% |
-| [addcmul](addcmul.md) | `default` | 126 | 19.4 | n/a | 6.65e+35 | 866 |
-| [asin](asin.md) | `default` | 0.499 | 0 | nowhere | 0.00374 | 271 |
-| [asin_bw](asin_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 456 |
-| [asinh](asinh.md) | `default` | 0.886 | 0.585 | 3.39e+38 | 0.25 | 365 |
-| [asinh_bw](asinh_bw.md) | `default` | 0.5 | 0.5 | 1.84e+19 | 0.00195 | 429 |
-| [atan](atan.md) | `default` | 0.527 | 0.513 | nowhere | 0.00395 | 232 ±28% |
-| [atan2](atan2.md) | `default` | 1.91 | 1.7 | n/a | 0.0089 | 262 |
-| [atan_bw](atan_bw.md) | `default` | 2.23 | 0.767 | 0.23 | 0.00869 | 625 ±9% |
-| [atanh](atanh.md) | `default` | 2.08 | 0.995 | nowhere | 0.00907 | 246 |
-| [atanh_bw](atanh_bw.md) | `default` | 0.5 | 0 | 9.19e+18 | 0.25 | 505 |
-| [bias_gelu_](bias_gelu_.md) | `default` | 179 | 86.3 | n/a | 7.48e+35 | 283 |
-| [cbrt](cbrt.md) | `default` | 0.507 | 0.502 | 3.39e+38 | 1.74e+10 | 228 |
-| [ceil](ceil.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 203 |
-| [celu](celu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 178 |
-| [celu_bw](celu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 536 |
-| [clamp](clamp.md) | `min=-1.0,max=1.0` | 0 | 0 | 3.39e+38 | 0 | 209 |
-|  | `min=0.0,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 228 ±58% |
-|  | `min=1.0,max=-1.0` | 0 | 0 | 3.39e+38 | 0 | 203 |
-| [clamp_bw](clamp_bw.md) | `default` | 0 | 0 | n/a | 0 | 1139 |
-| [clip](clip.md) | `min=-1.0,max=1.0` | 0 | 0 | 3.39e+38 | 0 | 203 ±9% |
-|  | `min=0.0,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 203 |
-|  | `min=1.0,max=-1.0` | 0 | 0 | 3.39e+38 | 0 | 202 |
-| [clip_bw](clip_bw.md) | `default` | 0 | 0 | n/a | 0 | 1109 |
-| [composite_example](composite_example.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 368 |
-| [cos](cos.md) | `default` | 0.552 | 0.552 | 9.99e+05 | 0.00195 | 229 |
-| [cos_bw](cos_bw.md) | `default` | 2.09e+42 ⚠ | 2.59e+39 | 2.15e+06 | 3.32e+38 | 782 ±6% |
-| [cosh](cosh.md) | `default` | 0.501 | 0.501 | 89 | 1.63e+35 | 276 |
-| [cosh_bw](cosh_bw.md) | `default` | 0.5 | 0.5 | 89 | 1.63e+35 | 658 |
-| [deg2rad](deg2rad.md) | `default` | 0.998 | 0.744 | 6.7e-37 | 3.95e+34 | 239 ±12% |
-| [digamma](digamma.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 400 ±5% |
-| [digamma_bw](digamma_bw.md) | `default` | 1.02e+08 ⚠ | 1.36e+04 | 1 | 6.44e+36 | 2862 |
-| [div](div.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 259 |
-| [div_bw](div_bw.md) | `default` | 85.3 | 85.3 | n/a | 2.84e+37 | 624 |
-| [div_no_nan](div_no_nan.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 654 |
-| [divide](divide.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 250 ±6% |
-| [divide_](divide_.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 247 |
-| [elu](elu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 179 |
-| [elu_bw](elu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 502 |
-| [eq_](eq_.md) | `default` | 0 | 0 | n/a | 0 | 258 ±9% |
-| [eqz](eqz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 |
-| [erf](erf.md) | `default` | 0.73 | 0.598 | 3.39e+38 | 0.0028 | 218 |
-| [erf_bw](erf_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 0.00389 | 565 |
-| [erfc](erfc.md) | `default` | 0.828 | 0.515 | 3.39e+38 | 0.00525 | 322 |
-| [erfc_bw](erfc_bw.md) | `default` | 70.5 | 3.04 | 1.38 | 0.0108 | 1139 |
-| [erfinv](erfinv.md) | `default` | 121 | 6.34 | 1.31e-38 | 0.0092 | 337 |
-| [erfinv_bw](erfinv_bw.md) | `default` | 0.501 | 0.501 | 0.996 | 0.0304 | 580 ±6% |
-| [exp](exp.md) | `default` | 0.892 | 0.556 | 3.39e+38 | 4.85e+35 | 192 ±6% |
-|  | `fast_approx` | 6.08 | 3.05 | nowhere | 5.5e+36 | 251 ±23% |
-| [exp2](exp2.md) | `default` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 245 |
-| [exp2_bw](exp2_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 5.92e+35 | 472 |
-| [exp_bw](exp_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 3.25e+35 | 469 ±11% |
-| [expm1](expm1.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.25e+35 | 258 ±7% |
-| [expm1_bw](expm1_bw.md) | `default` | 34 | 11 | 33.2 | 3.25e+35 | 438 |
-| [floor](floor.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 203 |
-| [floor_div](floor_div.md) | `default` | 64 | 42 | n/a | 1 | 1155 ±6% |
-| [fmod](fmod.md) | `default` | 9.14e+35 ⚠ | 8.94e+34 | n/a | 4.31e+31 | 274 |
-| [frac](frac.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 216 |
-| [ge_](ge_.md) | `default` | 0 | 0 | n/a | 0 | 242 |
-| [gelu](gelu.md) | `default` | 165 | 9.18 | 2.33e-38 | 0.00777 | 274 |
-|  | `fast_approx` | 1.14e+36 ⚠ | 1.82e+34 | 2.33e-38 | 0.0239 | 188 ±75% |
-| [gelu_bw](gelu_bw.md) | `default` | 0.939 | 0.681 | 3.39e+38 | 0.00719 | 709 ±5% |
-| [gez](gez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 206 ±14% |
-| [gt_](gt_.md) | `default` | 0 | 0 | n/a | 0 | 254 |
-| [gtz](gtz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 202 |
-| [hardmish](hardmish.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.000975 | 248 ±10% |
-| [hardshrink](hardshrink.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 241 ±13% |
-| [hardshrink_bw](hardshrink_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 463 ±15% |
-| [hardsigmoid](hardsigmoid.md) | `default` | 1 | 0.557 | 3.39e+38 | 0.00389 | 268 ±21% |
-| [hardsigmoid_bw](hardsigmoid_bw.md) | `default` | 0.333 | 0 | 3.39e+38 | 0.000326 | 429 |
-| [hardswish](hardswish.md) | `default` | 2.14 | 0.94 | 2.33e-38 | 0.0163 | 248 ±14% |
-| [hardswish_bw](hardswish_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0026 | 447 |
-| [hardtanh](hardtanh.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 181 |
-| [hardtanh_bw](hardtanh_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 425 |
-| [heaviside](heaviside.md) | `value=0.0` | 0 | 0 | 3.39e+38 | 0 | 202 ±9% |
-|  | `value=0.5` | 0 | 0 | 3.39e+38 | 0 | 201 |
-|  | `value=1.0` | 0 | 0 | 3.39e+38 | 0 | 200 |
-| [hypot](hypot.md) | `default` | 52.7 | 1.64 | n/a | 8.02e+16 | 247 |
-| [i0](i0.md) | `default` | 255 | 56.3 | 13.6 | 2.28e+38 | 259 |
-| [i0_bw](i0_bw.md) | `default` | 0.878 | 0.592 | 91.5 | 1.26e+35 | 804 |
-| [i1](i1.md) | `default` | 2.6e+03 ⚠ | 37 | 88.5 | 2.16e+38 | 404 |
-| [identity](identity.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 186 ±12% |
-| [isclose](isclose.md) | `default` | 0 | 0 | n/a | 0 | 254 |
-| [isfinite](isfinite.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 |
-| [isinf](isinf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 199 |
-| [isnan](isnan.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 199 |
+| [abs](abs.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 193 |
+| [abs_bw](abs_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 598 ±6% |
+| [acos](acos.md) | `default` | 0.5 | 0 | 1 | 0.0078 | 294 ±11% |
+| [acos_bw](acos_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 3536 |
+| [acosh](acosh.md) | `default` | 1.41 | 0.596 | 3.39e+38 | 0.25 | 366 |
+| [acosh_bw](acosh_bw.md) | `default` | 3.07 | 0.64 | 1.03 | 0.048 | 4053 |
+| [add](add.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 253 |
+| [add_](add_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 242 |
+| [addalpha](addalpha.md) | `alpha=2.0` | 254 | 2 | n/a | 3.38e+38 | 247 |
+| [addcdiv](addcdiv.md) | `default` | 2.11e+06 ⚠ | 2.35e+03 | n/a | 6.65e+35 | 327 |
+| [addcmul](addcmul.md) | `default` | 126 | 19.4 | n/a | 6.65e+35 | 330 |
+| [asin](asin.md) | `default` | 0.499 | 0 | nowhere | 0.00374 | 282 |
+| [asin_bw](asin_bw.md) | `default` | 0.499 | 0 | 0.996 | 0.0157 | 3446 |
+| [asinh](asinh.md) | `default` | 0.886 | 0.585 | 3.39e+38 | 0.25 | 501 |
+| [asinh_bw](asinh_bw.md) | `default` | 0.5 | 0.5 | 1.84e+19 | 0.00195 | 583 ±37% |
+| [atan](atan.md) | `default` | 0.527 | 0.513 | nowhere | 0.00395 | 209 |
+| [atan2](atan2.md) | `default` | 1.91 | 1.7 | n/a | 0.0089 | 261 |
+| [atan_bw](atan_bw.md) | `default` | 2.23 | 0.767 | 0.23 | 0.00869 | 639 ±16% |
+| [atanh](atanh.md) | `default` | 2.08 | 0.995 | nowhere | 0.00907 | 276 ±9% |
+| [atanh_bw](atanh_bw.md) | `default` | 0.5 | 0 | 9.19e+18 | 0.25 | 3846 |
+| [bias_gelu](bias_gelu.md) | `default` | 179 | 86.3 | n/a | 7.48e+35 | 247 |
+| [bias_gelu_](bias_gelu_.md) | `default` | 179 | 86.3 | n/a | 7.48e+35 | 248 |
+| [cbrt](cbrt.md) | `default` | 0.507 | 0.502 | 3.39e+38 | 1.74e+10 | 221 ±8% |
+| [ceil](ceil.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 197 ±10% |
+| [celu](celu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 201 ±11% |
+| [celu_bw](celu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 1275 |
+| [clamp](clamp.md) | `min=-1.0,max=1.0` | 0 | 0 | 3.39e+38 | 0 | 205 ±25% |
+|  | `min=0.0,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 202 ±6% |
+|  | `min=1.0,max=-1.0` | 0 | 0 | 3.39e+38 | 0 | 195 |
+| [clamp_bw](clamp_bw.md) | `default` | 0 | 0 | n/a | 0 | 1117 ±10% |
+| [clip](clip.md) | `min=-1.0,max=1.0` | 0 | 0 | 3.39e+38 | 0 | 198 |
+|  | `min=0.0,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 191 |
+|  | `min=1.0,max=-1.0` | 0 | 0 | 3.39e+38 | 0 | 194 ±6% |
+| [clip_bw](clip_bw.md) | `default` | 0 | 0 | n/a | 0 | 1107 |
+| [cos](cos.md) | `default` | 0.552 | 0.552 | 9.99e+05 | 0.00195 | 272 ±23% |
+| [cos_bw](cos_bw.md) | `default` | 2.09e+42 ⚠ | 2.59e+39 | 2.15e+06 | 3.32e+38 | 813 |
+| [cosh](cosh.md) | `default` | 0.501 | 0.501 | 89 | 1.63e+35 | 258 ±8% |
+| [cosh_bw](cosh_bw.md) | `default` | 0.5 | 0.5 | 89 | 1.63e+35 | 3080 ±8% |
+| [deg2rad](deg2rad.md) | `default` | 0.998 | 0.744 | 6.7e-37 | 3.95e+34 | 195 |
+| [digamma](digamma.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 399 ±12% |
+| [digamma_bw](digamma_bw.md) | `default` | 1.02e+08 ⚠ | 1.36e+04 | 1 | 6.44e+36 | 3179 |
+| [div](div.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 253 ±19% |
+| [div_bw](div_bw.md) | `default` | 85.3 | 85.3 | n/a | 2.84e+37 | 4894 |
+| [div_no_nan](div_no_nan.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 666 |
+| [divide](divide.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 261 ±28% |
+| [divide_](divide_.md) | `default` | 0.498 | 0 | n/a | 6.62e+35 | 255 ±9% |
+| [elu](elu.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 192 |
+| [elu_bw](elu_bw.md) | `default` | 0.516 | 0.505 | 3.39e+38 | 0.00199 | 1285 |
+| [eq](eq.md) | `default` | 0 | 0 | n/a | 0 | 253 ±6% |
+| [eq_](eq_.md) | `default` | 0 | 0 | n/a | 0 | 246 |
+| [eqz](eqz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 196 ±16% |
+| [erf](erf.md) | `default` | 0.73 | 0.598 | 3.39e+38 | 0.0028 | 193 ±12% |
+| [erf_bw](erf_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 0.00389 | 1144 |
+| [erfc](erfc.md) | `default` | 0.828 | 0.515 | 3.39e+38 | 0.00525 | 319 |
+| [erfc_bw](erfc_bw.md) | `default` | 70.5 | 3.04 | 1.38 | 0.0108 | 1140 |
+| [erfinv](erfinv.md) | `default` | 121 | 6.34 | 1.31e-38 | 0.0092 | 356 ±29% |
+| [erfinv_bw](erfinv_bw.md) | `default` | 0.501 | 0.501 | 0.996 | 0.0304 | 3621 |
+| [exp](exp.md) | `default` | 0.892 | 0.556 | 3.39e+38 | 4.85e+35 | 204 ±8% |
+|  | `fast_approx` | 6.08 | 3.05 | nowhere | 5.5e+36 | 198 |
+| [exp2](exp2.md) | `default` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 231 ±13% |
+| [exp2_bw](exp2_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 5.92e+35 | 820 |
+| [exp_bw](exp_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 3.25e+35 | 600 ±6% |
+| [expm1](expm1.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.25e+35 | 251 ±7% |
+| [expm1_bw](expm1_bw.md) | `default` | 34 | 11 | 33.2 | 3.25e+35 | 814 |
+| [floor](floor.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 ±21% |
+| [floor_div](floor_div.md) | `default` | 64 | 42 | n/a | 1 | 1178 |
+| [fmod](fmod.md) | `default` | 9.14e+35 ⚠ | 8.94e+34 | n/a | 4.31e+31 | 261 ±5% |
+| [frac](frac.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 199 |
+| [ge](ge.md) | `default` | 0 | 0 | n/a | 0 | 246 |
+| [ge_](ge_.md) | `default` | 0 | 0 | n/a | 0 | 246 ±18% |
+| [gelu](gelu.md) | `default` | 165 | 9.18 | 2.33e-38 | 0.00777 | 351 ±116% |
+|  | `fast_approx` | 1.14e+36 ⚠ | 1.82e+34 | 2.33e-38 | 0.0239 | 186 ±8% |
+| [gelu_bw](gelu_bw.md) | `default` | 0.939 | 0.681 | 3.39e+38 | 0.00719 | 706 |
+| [gez](gez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 190 |
+| [gt](gt.md) | `default` | 0 | 0 | n/a | 0 | 254 |
+| [gt_](gt_.md) | `default` | 0 | 0 | n/a | 0 | 243 |
+| [gtz](gtz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±9% |
+| [hardmish](hardmish.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.000975 | 194 ±11% |
+| [hardshrink](hardshrink.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 193 ±8% |
+| [hardshrink_bw](hardshrink_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 773 |
+| [hardsigmoid](hardsigmoid.md) | `default` | 1 | 0.557 | 3.39e+38 | 0.00389 | 191 ±13% |
+| [hardsigmoid_bw](hardsigmoid_bw.md) | `default` | 0.333 | 0 | 3.39e+38 | 0.000326 | 1183 |
+| [hardswish](hardswish.md) | `default` | 2.14 | 0.94 | 2.33e-38 | 0.0163 | 212 ±5% |
+| [hardswish_bw](hardswish_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0026 | 1655 |
+| [hardtanh](hardtanh.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 ±6% |
+| [hardtanh_bw](hardtanh_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 988 |
+| [heaviside](heaviside.md) | `value=0.0` | 0 | 0 | 3.39e+38 | 0 | 203 ±646% |
+|  | `value=0.5` | 0 | 0 | 3.39e+38 | 0 | 196 |
+|  | `value=1.0` | 0 | 0 | 3.39e+38 | 0 | 199 ±5% |
+| [hypot](hypot.md) | `default` | 52.7 | 1.64 | n/a | 8.02e+16 | 271 ±10% |
+| [i0](i0.md) | `default` | 255 | 56.3 | 13.6 | 2.28e+38 | 173 ±6% |
+| [i0_bw](i0_bw.md) | `default` | 0.878 | 0.592 | 91.5 | 1.26e+35 | 849 |
+| [i1](i1.md) | `default` | 2.6e+03 ⚠ | 37 | 88.5 | 2.16e+38 | 442 ±6% |
+| [identity](identity.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±8% |
+| [isclose](isclose.md) | `default` | 0 | 0 | n/a | 0 | 262 |
+| [isfinite](isfinite.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 193 ±13% |
+| [isinf](isinf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 ±6% |
+| [isnan](isnan.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 202 ±49% |
 | [isneginf](isneginf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 |
-| [isposinf](isposinf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 |
-| [l1_loss](l1_loss.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 236 |
-| [ldexp_](ldexp_.md) | `default` | 255 | 94.4 | n/a | 3.39e+38 | 251 |
-| [le_](le_.md) | `default` | 0 | 0 | n/a | 0 | 238 |
-| [leaky_relu](leaky_relu.md) | `negative_slope=0.0` | 0 | 0 | 3.39e+38 | 0 | 178 |
-|  | `negative_slope=0.01` | 0.96 | 0.741 | 3.39e+38 | 1.99e+34 | 197 ±20% |
-|  | `negative_slope=1.0` | 0 | 0 | 3.39e+38 | 0 | 239 ±30% |
-| [leaky_relu_bw](leaky_relu_bw.md) | `default` | 0.16 | 0 | 3.39e+38 | 9.77e-06 | 430 ±6% |
-| [lerp](lerp.md) | `default` | 1.77e+03 ⚠ | 39.9 | n/a | 6.65e+35 | 789 ±52% |
-| [lez](lez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±39% |
-| [lgamma](lgamma.md) | `default` | 324 | 0.846 | 0.414 | 7.5e+35 | 840 ±7% |
-| [lgamma_bw](lgamma_bw.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 791 ±10% |
-| [log](log.md) | `default` | 0.78 | 0.534 | 3.39e+38 | 0.25 | 234 ±17% |
-| [log10](log10.md) | `default` | 0.785 | 0.543 | 3.39e+38 | 0.125 | 255 |
-| [log10_bw](log10_bw.md) | `default` | 0.497 | 0 | 3.69e+37 | 8.26e+34 | 496 ±18% |
-| [log1p](log1p.md) | `default` | 0.931 | 0.57 | 3.39e+38 | 0.25 | 252 ±5% |
-| [log1p_bw](log1p_bw.md) | `default` | 0.5 | 0 | 8.47e+37 | 0.167 | 488 |
-| [log2](log2.md) | `default` | 0.766 | 0.542 | 3.39e+38 | 0.248 | 260 |
-| [log2_bw](log2_bw.md) | `default` | 0.498 | 0 | 1.22e+38 | 3.31e+35 | 514 ±17% |
-| [log_bw](log_bw.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 472 |
-| [log_sigmoid](log_sigmoid.md) | `default` | 6.39 | 1.38 | 0.426 | 0.0215 | 198 |
-| [log_sigmoid_bw](log_sigmoid_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 596 |
-| [logaddexp2_](logaddexp2_.md) | `default` | 6.87e+10 ⚠ | 2.05e+06 | n/a | 1 | 261 |
-| [logaddexp_](logaddexp_.md) | `default` | 2.22e+05 ⚠ | 44.7 | n/a | 1 | 272 |
-| [logical_and_](logical_and_.md) | `default` | 0 | 0 | n/a | 0 | 245 |
-| [logical_not](logical_not.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 201 |
-| [logical_not_](logical_not_.md) | `default` | 0 | 0 | 1 | 0 | 199 |
-| [logical_or_](logical_or_.md) | `default` | 0 | 0 | n/a | 0 | 243 |
-| [logical_xor_](logical_xor_.md) | `default` | 0 | 0 | n/a | 0 | 245 ±6% |
-| [logit](logit.md) | `default` | 64 | 1.67 | 0.395 | 0.25 | 347 |
-| [logit_bw](logit_bw.md) | `default` | 0.499 | 0 | 0.996 | 1.65e+35 | 473 ±6% |
-| [logiteps_bw](logiteps_bw.md) | `default` | 1.65 | 0.729 | 0.996 | 1.65e+35 | 3195 |
-| [lt_](lt_.md) | `default` | 0 | 0 | n/a | 0 | 244 |
-| [ltz](ltz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 |
-| [mac](mac.md) | `default` | 63.5 | 26.4 | n/a | 31.9 | 871 ±8% |
-| [mish](mish.md) | `default` | 1.49 | 0.666 | 1.95e-38 | 0.00801 | 223 |
-| [mse_loss](mse_loss.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 258 |
-| [multigammaln](multigammaln.md) | `default` | 724 | 1.67 | 5.55e-17 | 1.77e+36 | 4631 |
-| [multigammaln_bw](multigammaln_bw.md) | `default` | 97 | 14.6 | 5.55e-17 | 1.23e+16 | 1130 |
-| [multiply](multiply.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 242 |
-| [multiply_](multiply_.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 240 |
-| [ne_](ne_.md) | `default` | 0 | 0 | n/a | 0 | 253 |
-| [neg](neg.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 180 |
-| [nextafter](nextafter.md) | `default` | 1 | 1 | n/a | 1.33e+36 | 252 |
-| [nez](nez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 229 ±15% |
-| [polygamma](polygamma.md) | `k=1` | 1.02e+08 ⚠ | 2.13e+05 | 0.996 | 6.44e+36 | 364 ±7% |
-|  | `k=2` | 3.57e+08 ⚠ | 1.21e+06 | 4.47 | 6.75e+35 | 484 |
-|  | `k=4` | 3.22e+09 ⚠ | 1.65e+07 | 3.48 | 6.61e+35 | 518 |
-| [polygamma_bw](polygamma_bw.md) | `n=1` | 3.57e+08 ⚠ | 1.21e+06 | 4.47 | 6.75e+35 | 3093 |
-| [pow](pow.md) | `default` | 4.86e+18 ⚠ | 2.08e+14 | n/a | 2.31e+38 | 370 ±6% |
-| [pow_bw](pow_bw.md) | `exponent=2.0` | 0 | 0 | 1.69e+38 | 0 | 464 |
-| [prelu](prelu.md) | `weight=0.25` | 0 | 0 | 4.68e-38 | 1.17e-38 | 201 |
-| [rad2deg](rad2deg.md) | `default` | 0.992 | 0.75 | 5.9e+36 | 1.32e+36 | 238 ±20% |
-| [rdiv](rdiv.md) | `value=2.0` | 0.498 | 0 | 8.47e+37 | 3.31e+35 | 201 |
-| [reciprocal](reciprocal.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 184 |
-| [reciprocal_bw](reciprocal_bw.md) | `default` | 0.498 | 0 | 9.22e+18 | 6.53e+35 | 570 ±6% |
-| [relu](relu.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 250 ±20% |
-| [relu6](relu6.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 240 ±16% |
-| [relu6_bw](relu6_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 453 |
-| [relu_bw](relu_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 429 ±5% |
-| [relu_max](relu_max.md) | `upper_limit=0.0` | 0 | 0 | 3.39e+38 | 0 | 251 ±18% |
-|  | `upper_limit=1.0` | 0 | 0 | 3.39e+38 | 0 | 248 ±12% |
-|  | `upper_limit=6.0` | 0 | 0 | 3.39e+38 | 0 | 183 |
-| [relu_min](relu_min.md) | `lower_limit=0.0` | 0 | 0 | 3.39e+38 | 0 | 251 ±12% |
-|  | `lower_limit=1.0` | 0 | 0 | 3.39e+38 | 0 | 239 ±6% |
-| [round](round.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 213 ±8% |
-| [rpow](rpow.md) | `exponent=0.5` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 349 |
-|  | `exponent=1.0` | 0 | 0 | 3.39e+38 | 0 | 350 |
-|  | `exponent=2.0` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 350 |
-| [rsqrt](rsqrt.md) | `default` | 0.499 | 0 | 3.39e+38 | 1.8e+16 | 208 |
-| [rsqrt_bw](rsqrt_bw.md) | `default` | 0.496 | 0 | 1.22e+25 | 6.47e+35 | 676 ±8% |
-| [rsub](rsub.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 243 |
-| [rsub_](rsub_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 240 ±21% |
-| [selu](selu.md) | `default` | 0.5 | 0 | 3.39e+38 | 6.6e+35 | 188 |
-| [selu_bw](selu_bw.md) | `default` | 0.517 | 0.507 | 3.39e+38 | 0.00398 | 529 |
-| [sigmoid](sigmoid.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 259 |
-| [sigmoid_accurate](sigmoid_accurate.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 258 |
-| [sigmoid_bw](sigmoid_bw.md) | `default` | 47 | 5.9 | 33 | 0.000489 | 652 |
-| [sign](sign.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 185 |
-| [signbit](signbit.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 ±20% |
-| [silu](silu.md) | `default` | 0.888 | 0.582 | 2.33e-38 | 0.0156 | 268 |
-| [silu_bw](silu_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0039 | 644 ±5% |
-| [sin](sin.md) | `default` | 0.552 | 0.526 | 9.99e+05 | 0.00195 | 202 ±6% |
-| [sin_bw](sin_bw.md) | `default` | 2.98e+41 ⚠ | 1.39e+39 | 1.07e+06 | 3.32e+38 | 608 |
-| [sinh](sinh.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 188 ±7% |
-| [sinh_bw](sinh_bw.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 580 |
-| [softcap](softcap.md) | `beta=50.0` | 0.718 | 0.574 | nowhere | 0.166 | 249 ±14% |
-| [softplus](softplus.md) | `default` | 0.513 | 0.504 | 3.39e+38 | 0.0155 | 230 |
-| [softplus_bw](softplus_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 601 |
-| [softshrink](softshrink.md) | `default` | 1 | 0.948 | 3.39e+38 | 3.28e+04 | 191 ±19% |
-| [softshrink_bw](softshrink_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 451 ±6% |
-| [softsign](softsign.md) | `default` | 1 | 0.605 | 8.47e+37 | 1 | 245 ±20% |
-| [softsign_bw](softsign_bw.md) | `default` | 79 | 3.74 | 0.00391 | 0.0169 | 640 |
-| [sqrt](sqrt.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.6e+16 | 220 ±5% |
-| [sqrt_bw](sqrt_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 8.99e+15 | 526 ±5% |
-| [square](square.md) | `default` | 0.5 | 0 | 1.84e+19 | 6.59e+35 | 182 |
-| [square_bw](square_bw.md) | `default` | 0 | 0 | 1.69e+38 | 0 | 429 ±11% |
-| [squared_difference](squared_difference.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 240 |
-| [squared_difference_](squared_difference_.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 239 |
-| [subalpha](subalpha.md) | `alpha=2.0` | 254 | 2 | n/a | 3.38e+38 | 262 ±10% |
-| [subtract](subtract.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 260 ±18% |
-| [subtract_](subtract_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 239 |
-| [swish](swish.md) | `default` | 0.888 | 0.582 | 2.33e-38 | 0.0156 | 268 |
-| [tan](tan.md) | `default` | 0.551 | 0.509 | 9.99e+05 | 2.86 | 260 ±6% |
-| [tan_bw](tan_bw.md) | `default` | 3.57e+40 ⚠ | 1e+38 | 940 | 3.32e+38 | 1013 |
-| [tanh](tanh.md) | `default` | 0.811 | 0.586 | nowhere | 0.00317 | 234 ±18% |
-| [tanh_bw](tanh_bw.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 793 |
-| [tanhshrink](tanhshrink.md) | `default` | 63.5 | 5.83 | 1.35e-08 | 1 | 273 ±8% |
-| [tanhshrink_bw](tanhshrink_bw.md) | `default` | 63 | 6.1 | 7.45e-09 | 0.0064 | 750 |
-| [threshold](threshold.md) | `threshold=0.0,value=1.0` | 0 | 0 | 3.39e+38 | 0 | 234 ±14% |
-|  | `threshold=0.5,value=0.0` | 0 | 0 | 3.39e+38 | 0 | 250 ±17% |
-| [threshold_bw](threshold_bw.md) | `min=0.5,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 791 |
-| [trunc](trunc.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 200 |
-| [where](where.md) | `default` | 0 | 0 | n/a | 0 | 383 ±7% |
-| [xielu](xielu.md) | `default` | 0.5 | 0.5 | 2.33e-38 | 6.6e+35 | 415 |
+| [isposinf](isposinf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 192 ±7% |
+| [l1_loss](l1_loss.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 245 |
+| [ldexp](ldexp.md) | `default` | 255 | 94.4 | n/a | 3.39e+38 | 261 |
+| [ldexp_](ldexp_.md) | `default` | 255 | 94.4 | n/a | 3.39e+38 | 251 ±6% |
+| [le](le.md) | `default` | 0 | 0 | n/a | 0 | 258 ±32% |
+| [le_](le_.md) | `default` | 0 | 0 | n/a | 0 | 244 ±15% |
+| [leaky_relu](leaky_relu.md) | `negative_slope=0.0` | 0 | 0 | 3.39e+38 | 0 | 195 |
+|  | `negative_slope=0.01` | 0.96 | 0.741 | 3.39e+38 | 1.99e+34 | 193 ±1010% |
+|  | `negative_slope=1.0` | 0 | 0 | 3.39e+38 | 0 | 192 |
+| [leaky_relu_bw](leaky_relu_bw.md) | `default` | 0.16 | 0 | 3.39e+38 | 9.77e-06 | 883 |
+| [lerp](lerp.md) | `default` | 1.77e+03 ⚠ | 39.9 | n/a | 6.65e+35 | 328 ±58% |
+| [lez](lez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 194 |
+| [lgamma](lgamma.md) | `default` | 324 | 0.846 | 0.414 | 7.5e+35 | 837 |
+| [lgamma_bw](lgamma_bw.md) | `default` | 5.57e+05 ⚠ | 177 | nowhere | 8.51e+37 | 800 |
+| [log](log.md) | `default` | 0.78 | 0.534 | 3.39e+38 | 0.25 | 239 |
+| [log10](log10.md) | `default` | 0.785 | 0.543 | 3.39e+38 | 0.125 | 252 |
+| [log10_bw](log10_bw.md) | `default` | 0.497 | 0 | 3.69e+37 | 8.26e+34 | 2427 |
+| [log1p](log1p.md) | `default` | 0.931 | 0.57 | 3.39e+38 | 0.25 | 257 |
+| [log1p_bw](log1p_bw.md) | `default` | 0.5 | 0 | 8.47e+37 | 0.167 | 2421 |
+| [log2](log2.md) | `default` | 0.766 | 0.542 | 3.39e+38 | 0.248 | 256 |
+| [log2_bw](log2_bw.md) | `default` | 0.498 | 0 | 1.22e+38 | 3.31e+35 | 2434 ±17% |
+| [log_bw](log_bw.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 1849 |
+| [log_sigmoid](log_sigmoid.md) | `default` | 6.39 | 1.38 | 0.426 | 0.0215 | 235 |
+| [log_sigmoid_bw](log_sigmoid_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 2708 |
+| [logaddexp](logaddexp.md) | `default` | 2.22e+05 ⚠ | 44.7 | n/a | 1 | 326 ±10% |
+| [logaddexp2](logaddexp2.md) | `default` | 6.87e+10 ⚠ | 2.05e+06 | n/a | 1 | 385 |
+| [logaddexp2_](logaddexp2_.md) | `default` | 6.87e+10 ⚠ | 2.05e+06 | n/a | 1 | 385 ±9% |
+| [logaddexp_](logaddexp_.md) | `default` | 2.22e+05 ⚠ | 44.7 | n/a | 1 | 307 |
+| [logical_and](logical_and.md) | `default` | 0 | 0 | n/a | 0 | 266 ±91% |
+| [logical_and_](logical_and_.md) | `default` | 0 | 0 | n/a | 0 | 258 ±30% |
+| [logical_not](logical_not.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 194 ±5% |
+| [logical_not_](logical_not_.md) | `default` | 0 | 0 | 1 | 0 | 194 ±11% |
+| [logical_or](logical_or.md) | `default` | 0 | 0 | n/a | 0 | 261 ±19% |
+| [logical_or_](logical_or_.md) | `default` | 0 | 0 | n/a | 0 | 264 ±17% |
+| [logical_xor_](logical_xor_.md) | `default` | 0 | 0 | n/a | 0 | 254 ±7% |
+| [logit](logit.md) | `default` | 64 | 1.67 | 0.395 | 0.25 | 337 |
+| [logit_bw](logit_bw.md) | `default` | 0.499 | 0 | 0.996 | 1.65e+35 | 3204 |
+| [logiteps_bw](logiteps_bw.md) | `default` | 1.65 | 0.729 | 0.996 | 1.65e+35 | 3822 |
+| [lt](lt.md) | `default` | 0 | 0 | n/a | 0 | 249 ±5% |
+| [lt_](lt_.md) | `default` | 0 | 0 | n/a | 0 | 253 |
+| [ltz](ltz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 |
+| [mac](mac.md) | `default` | 63.5 | 26.4 | n/a | 31.9 | 331 |
+| [maximum](maximum.md) | `default` | 0 | 0 | n/a | 0 | 254 ±21% |
+| [minimum](minimum.md) | `default` | 0 | 0 | n/a | 0 | 256 ±34% |
+| [mish](mish.md) | `default` | 1.49 | 0.666 | 1.95e-38 | 0.00801 | 268 ±7% |
+| [mse_loss](mse_loss.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 254 ±12% |
+| [multigammaln](multigammaln.md) | `default` | 724 | 1.67 | 5.55e-17 | 1.77e+36 | 4668 |
+| [multigammaln_bw](multigammaln_bw.md) | `default` | 97 | 14.6 | 5.55e-17 | 1.23e+16 | 3815 |
+| [multiply](multiply.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 248 ±7% |
+| [multiply_](multiply_.md) | `default` | 0.5 | 0 | n/a | 0.0156 | 246 ±6% |
+| [ne](ne.md) | `default` | 0 | 0 | n/a | 0 | 246 |
+| [ne_](ne_.md) | `default` | 0 | 0 | n/a | 0 | 259 ±45% |
+| [neg](neg.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 193 ±8% |
+| [nextafter](nextafter.md) | `default` | 1 | 1 | n/a | 1.33e+36 | 1457 |
+| [nez](nez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 192 ±11% |
+| [polygamma](polygamma.md) | `k=1` | 1.02e+08 ⚠ | 2.13e+05 | 0.996 | 6.44e+36 | 347 |
+|  | `k=2` | 3.57e+08 ⚠ | 1.21e+06 | 4.47 | 6.75e+35 | 409 |
+|  | `k=4` | 3.22e+09 ⚠ | 1.65e+07 | 3.48 | 6.61e+35 | 443 |
+| [polygamma_bw](polygamma_bw.md) | `n=1` | 3.57e+08 ⚠ | 1.21e+06 | 4.47 | 6.75e+35 | 3236 |
+| [pow](pow.md) | `default` | 4.86e+18 ⚠ | 2.08e+14 | n/a | 2.31e+38 | 407 |
+| [pow_bw](pow_bw.md) | `exponent=2.0` | 0 | 0 | 1.69e+38 | 0 | 1188 |
+| [prelu](prelu.md) | `weight=0.25` | 0 | 0 | 4.68e-38 | 1.17e-38 | 195 |
+| [rad2deg](rad2deg.md) | `default` | 0.992 | 0.75 | 5.9e+36 | 1.32e+36 | 198 ±13% |
+| [rdiv](rdiv.md) | `value=2.0` | 0.498 | 0 | 8.47e+37 | 3.31e+35 | 195 ±16% |
+| [reciprocal](reciprocal.md) | `default` | 0.498 | 0 | 8.47e+37 | 1.65e+35 | 194 ±18% |
+| [reciprocal_bw](reciprocal_bw.md) | `default` | 0.498 | 0 | 9.22e+18 | 6.53e+35 | 2392 |
+| [relu](relu.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 198 ±7% |
+| [relu6](relu6.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 196 |
+| [relu6_bw](relu6_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 1850 ±6% |
+| [relu_bw](relu_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 603 |
+| [relu_max](relu_max.md) | `upper_limit=0.0` | 0 | 0 | 3.39e+38 | 0 | 192 |
+|  | `upper_limit=1.0` | 0 | 0 | 3.39e+38 | 0 | 200 |
+|  | `upper_limit=6.0` | 0 | 0 | 3.39e+38 | 0 | 197 ±12% |
+| [relu_min](relu_min.md) | `lower_limit=0.0` | 0 | 0 | 3.39e+38 | 0 | 198 |
+|  | `lower_limit=1.0` | 0 | 0 | 3.39e+38 | 0 | 191 |
+| [remainder](remainder.md) | `default` | 1.08e+36 ⚠ | 1.22e+35 | n/a | 4.31e+31 | 268 |
+| [round](round.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 196 ±9% |
+| [rpow](rpow.md) | `exponent=0.5` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 384 ±20% |
+|  | `exponent=1.0` | 0 | 0 | 3.39e+38 | 0 | 387 ±14% |
+|  | `exponent=2.0` | 0.898 | 0.564 | 3.39e+38 | 2.57e+34 | 380 ±7% |
+| [rsqrt](rsqrt.md) | `default` | 0.499 | 0 | 3.39e+38 | 1.8e+16 | 248 ±6% |
+| [rsqrt_bw](rsqrt_bw.md) | `default` | 0.496 | 0 | 1.22e+25 | 6.47e+35 | 2822 |
+| [rsub](rsub.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 248 |
+| [rsub_](rsub_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 255 ±84% |
+| [selu](selu.md) | `default` | 0.5 | 0 | 3.39e+38 | 6.6e+35 | 208 ±250% |
+| [selu_bw](selu_bw.md) | `default` | 0.517 | 0.507 | 3.39e+38 | 0.00398 | 1470 |
+| [sigmoid](sigmoid.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 251 ±7% |
+| [sigmoid_accurate](sigmoid_accurate.md) | `default` | 0.873 | 0.522 | 3.39e+38 | 0.00235 | 253 ±5% |
+| [sigmoid_bw](sigmoid_bw.md) | `default` | 47 | 5.9 | 33 | 0.000489 | 1053 |
+| [sign](sign.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 195 ±7% |
+| [signbit](signbit.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 194 ±5% |
+| [silu](silu.md) | `default` | 0.888 | 0.582 | 2.33e-38 | 0.0156 | 168 ±14% |
+| [silu_bw](silu_bw.md) | `default` | 0.5 | 0.5 | 3.39e+38 | 0.0039 | 1449 |
+| [sin](sin.md) | `default` | 0.552 | 0.526 | 9.99e+05 | 0.00195 | 235 ±5% |
+| [sin_bw](sin_bw.md) | `default` | 2.98e+41 ⚠ | 1.39e+39 | 1.07e+06 | 3.32e+38 | 678 |
+| [sinh](sinh.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 186 |
+| [sinh_bw](sinh_bw.md) | `default` | 0.5 | 0 | 89 | 1.63e+35 | 2806 |
+| [softcap](softcap.md) | `beta=50.0` | 0.718 | 0.574 | nowhere | 0.166 | 236 |
+| [softplus](softplus.md) | `default` | 0.513 | 0.504 | 3.39e+38 | 0.0155 | 192 ±7% |
+| [softplus_bw](softplus_bw.md) | `default` | 0.516 | 0.436 | 3.39e+38 | 0.00197 | 2015 |
+| [softshrink](softshrink.md) | `default` | 1 | 0.948 | 3.39e+38 | 3.28e+04 | 203 |
+| [softshrink_bw](softshrink_bw.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 988 |
+| [softsign](softsign.md) | `default` | 1 | 0.605 | 8.47e+37 | 1 | 196 |
+| [softsign_bw](softsign_bw.md) | `default` | 79 | 3.74 | 0.00391 | 0.0169 | 622 |
+| [sqrt](sqrt.md) | `default` | 0.5 | 0 | 3.39e+38 | 3.6e+16 | 233 ±11% |
+| [sqrt_bw](sqrt_bw.md) | `default` | 0.499 | 0 | 3.39e+38 | 8.99e+15 | 3022 |
+| [square](square.md) | `default` | 0.5 | 0 | 1.84e+19 | 6.59e+35 | 196 |
+| [square_bw](square_bw.md) | `default` | 0 | 0 | 1.69e+38 | 0 | 613 ±25% |
+| [squared_difference](squared_difference.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 248 ±7% |
+| [squared_difference_](squared_difference_.md) | `default` | 2.03 | 1.79 | n/a | 1.85e+36 | 245 |
+| [subalpha](subalpha.md) | `alpha=2.0` | 254 | 2 | n/a | 3.38e+38 | 249 |
+| [subtract](subtract.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 249 ±5% |
+| [subtract_](subtract_.md) | `default` | 0.621 | 0.571 | n/a | 7.48e+35 | 245 ±15% |
+| [swish](swish.md) | `default` | 0.888 | 0.582 | 2.33e-38 | 0.0156 | 176 ±7% |
+| [tan](tan.md) | `default` | 0.551 | 0.509 | 9.99e+05 | 2.86 | 213 ±10% |
+| [tan_bw](tan_bw.md) | `default` | 3.57e+40 ⚠ | 1e+38 | 940 | 3.32e+38 | 970 |
+| [tanh](tanh.md) | `default` | 0.811 | 0.586 | nowhere | 0.00317 | 198 |
+| [tanh_bw](tanh_bw.md) | `default` | 0.5 | 0 | 3.39e+38 | 0.00195 | 618 |
+| [tanhshrink](tanhshrink.md) | `default` | 63.5 | 5.83 | 1.35e-08 | 1 | 180 ±6% |
+| [tanhshrink_bw](tanhshrink_bw.md) | `default` | 63 | 6.1 | 7.45e-09 | 0.0064 | 770 |
+| [threshold](threshold.md) | `threshold=0.0,value=1.0` | 0 | 0 | 3.39e+38 | 0 | 198 |
+|  | `threshold=0.5,value=0.0` | 0 | 0 | 3.39e+38 | 0 | 199 ±28% |
+| [threshold_bw](threshold_bw.md) | `min=0.5,max=0.0` | 0 | 0 | 3.39e+38 | 0 | 770 ±21% |
+| [trunc](trunc.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 201 ±14% |
+| [where](where.md) | `default` | 0 | 0 | n/a | 0 | 325 |
+| [xielu](xielu.md) | `default` | 0.5 | 0.5 | 2.33e-38 | 6.6e+35 | 436 |
+| [xlogy](xlogy.md) | `default` | 23.5 | 17.6 | n/a | 1.22e+35 | 257 ±7% |
 
 ## Not measurable on Blackhole (BH), bfloat16
 
@@ -227,18 +242,7 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 | Op | Why |
 |----|-----|
-| `as_tensor` | ttnn.from_torch(): incompatible function arguments. |
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
-| `clamped_silu_glu` | ttnn.clamped_silu_glu(): incompatible function arguments. |
-| `composite_example_multiple_return` | 'list' object has no attribute 'dtype' |
-| `dequantize` | TT_FATAL @ ttnn/cpp/ttnn/operations/eltwise/quantization/quantization.cpp:540: is_supported_quantized_dtype(a_dtype) |
-| `is_imag` | ttnn.is_imag(): incompatible function arguments. |
-| `moreh_abs_pow` | ttnn.moreh_abs_pow(): incompatible function arguments. |
-| `moreh_mean_backward` | bad optional access |
-| `moreh_sgd` | ttnn.moreh_sgd(): incompatible function arguments. |
-| `moreh_sum_backward` | TT_FATAL @ ttnn/cpp/ttnn/operations/moreh/moreh_sum_backward/moreh_sum_backward.cpp:20: (input.has_value() || input_grad.has_value()) |
-| `rdiv_bw` | ttnn.rdiv_bw(): incompatible function arguments. |
-| `rpow_bw` | ttnn.rpow_bw(): incompatible function arguments. |
 
 
 ---
@@ -325,6 +329,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![atanh_bw default](../../../charts/bh/bf16/atanh_bw_default_ulp.svg)
 
+### [bias_gelu](bias_gelu.md)
+
+![bias_gelu default](../../../charts/bh/bf16/bias_gelu_default_ulp.svg)
+
 ### [bias_gelu_](bias_gelu_.md)
 
 ![bias_gelu_ default](../../../charts/bh/bf16/bias_gelu__default_ulp.svg)
@@ -368,10 +376,6 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [clip_bw](clip_bw.md)
 
 ![clip_bw default](../../../charts/bh/bf16/clip_bw_default_ulp.svg)
-
-### [composite_example](composite_example.md)
-
-![composite_example default](../../../charts/bh/bf16/composite_example_default_ulp.svg)
 
 ### [cos](cos.md)
 
@@ -428,6 +432,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [elu_bw](elu_bw.md)
 
 ![elu_bw default](../../../charts/bh/bf16/elu_bw_default_ulp.svg)
+
+### [eq](eq.md)
+
+![eq default](../../../charts/bh/bf16/eq_default_ulp.svg)
 
 ### [eq_](eq_.md)
 
@@ -503,6 +511,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![frac default](../../../charts/bh/bf16/frac_default_ulp.svg)
 
+### [ge](ge.md)
+
+![ge default](../../../charts/bh/bf16/ge_default_ulp.svg)
+
 ### [ge_](ge_.md)
 
 ![ge_ default](../../../charts/bh/bf16/ge__default_ulp.svg)
@@ -520,6 +532,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [gez](gez.md)
 
 ![gez default](../../../charts/bh/bf16/gez_default_ulp.svg)
+
+### [gt](gt.md)
+
+![gt default](../../../charts/bh/bf16/gt_default_ulp.svg)
 
 ### [gt_](gt_.md)
 
@@ -621,9 +637,17 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![l1_loss default](../../../charts/bh/bf16/l1_loss_default_ulp.svg)
 
+### [ldexp](ldexp.md)
+
+![ldexp default](../../../charts/bh/bf16/ldexp_default_ulp.svg)
+
 ### [ldexp_](ldexp_.md)
 
 ![ldexp_ default](../../../charts/bh/bf16/ldexp__default_ulp.svg)
+
+### [le](le.md)
+
+![le default](../../../charts/bh/bf16/le_default_ulp.svg)
 
 ### [le_](le_.md)
 
@@ -697,6 +721,14 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![log_sigmoid_bw default](../../../charts/bh/bf16/log_sigmoid_bw_default_ulp.svg)
 
+### [logaddexp](logaddexp.md)
+
+![logaddexp default](../../../charts/bh/bf16/logaddexp_default_ulp.svg)
+
+### [logaddexp2](logaddexp2.md)
+
+![logaddexp2 default](../../../charts/bh/bf16/logaddexp2_default_ulp.svg)
+
 ### [logaddexp2_](logaddexp2_.md)
 
 ![logaddexp2_ default](../../../charts/bh/bf16/logaddexp2__default_ulp.svg)
@@ -704,6 +736,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [logaddexp_](logaddexp_.md)
 
 ![logaddexp_ default](../../../charts/bh/bf16/logaddexp__default_ulp.svg)
+
+### [logical_and](logical_and.md)
+
+![logical_and default](../../../charts/bh/bf16/logical_and_default_ulp.svg)
 
 ### [logical_and_](logical_and_.md)
 
@@ -716,6 +752,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [logical_not_](logical_not_.md)
 
 ![logical_not_ default](../../../charts/bh/bf16/logical_not__default_ulp.svg)
+
+### [logical_or](logical_or.md)
+
+![logical_or default](../../../charts/bh/bf16/logical_or_default_ulp.svg)
 
 ### [logical_or_](logical_or_.md)
 
@@ -737,6 +777,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![logiteps_bw default](../../../charts/bh/bf16/logiteps_bw_default_ulp.svg)
 
+### [lt](lt.md)
+
+![lt default](../../../charts/bh/bf16/lt_default_ulp.svg)
+
 ### [lt_](lt_.md)
 
 ![lt_ default](../../../charts/bh/bf16/lt__default_ulp.svg)
@@ -748,6 +792,14 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [mac](mac.md)
 
 ![mac default](../../../charts/bh/bf16/mac_default_ulp.svg)
+
+### [maximum](maximum.md)
+
+![maximum default](../../../charts/bh/bf16/maximum_default_ulp.svg)
+
+### [minimum](minimum.md)
+
+![minimum default](../../../charts/bh/bf16/minimum_default_ulp.svg)
 
 ### [mish](mish.md)
 
@@ -772,6 +824,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [multiply_](multiply_.md)
 
 ![multiply_ default](../../../charts/bh/bf16/multiply__default_ulp.svg)
+
+### [ne](ne.md)
+
+![ne default](../../../charts/bh/bf16/ne_default_ulp.svg)
 
 ### [ne_](ne_.md)
 
@@ -858,6 +914,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ![relu_min lower_limit=0.0](../../../charts/bh/bf16/relu_min_lower_limit0.0_ulp.svg)
 
 ![relu_min lower_limit=1.0](../../../charts/bh/bf16/relu_min_lower_limit1.0_ulp.svg)
+
+### [remainder](remainder.md)
+
+![remainder default](../../../charts/bh/bf16/remainder_default_ulp.svg)
 
 ### [round](round.md)
 
@@ -1052,4 +1112,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [xielu](xielu.md)
 
 ![xielu default](../../../charts/bh/bf16/xielu_default_ulp.svg)
+
+### [xlogy](xlogy.md)
+
+![xlogy default](../../../charts/bh/bf16/xlogy_default_ulp.svg)
 
