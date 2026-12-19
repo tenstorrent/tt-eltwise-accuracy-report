@@ -139,7 +139,7 @@ Total: 219 ops measured
 | [logical_xor_](logical_xor_/README.md) | binary | [0](logical_xor_/README.md) | [0](logical_xor_/README.md) | [0](logical_xor_/README.md) | [0](logical_xor_/README.md) |
 | [logit](logit/README.md) | unary | [64](logit/README.md) | [4.19e+06](logit/README.md) | [64](logit/README.md) | [4.19e+06](logit/README.md) |
 | [logit_bw](logit_bw/README.md) | unary_bw | [0.499](logit_bw/README.md) | [2.36](logit_bw/README.md) | [0.499](logit_bw/README.md) | [2.28](logit_bw/README.md) |
-| [logiteps_bw](logiteps_bw/README.md) | unary_bw | [1.65](logiteps_bw/README.md) | [2.36](logiteps_bw/README.md) | [0.499](logiteps_bw/README.md) | [2.28](logiteps_bw/README.md) |
+| [logiteps_bw](logiteps_bw/README.md) | unary_bw | [0.499](logiteps_bw/README.md) | [2.36](logiteps_bw/README.md) | [0.499](logiteps_bw/README.md) | [2.28](logiteps_bw/README.md) |
 | [lt](lt/README.md) | binary | [0](lt/README.md) | [0](lt/README.md) | — | — |
 | [lt_](lt_/README.md) | binary | [0](lt_/README.md) | [0](lt_/README.md) | [0](lt_/README.md) | [0](lt_/README.md) |
 | [ltz](ltz/README.md) | unary | [0](ltz/README.md) | [0](ltz/README.md) | [0](ltz/README.md) | [0](ltz/README.md) |

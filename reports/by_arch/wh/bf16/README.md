@@ -151,7 +151,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [logical_xor_](logical_xor_.md) | `default` | 0 | 0 | n/a | 0 | 561 |
 | [logit](logit.md) | `default` | 64 | 1.67 | 0.395 | 0.25 | 895 |
 | [logit_bw](logit_bw.md) | `default` | 0.499 | 0 | 0.996 | 1.65e+35 | 6964 |
-| [logiteps_bw](logiteps_bw.md) | `default` | 1.65 | 0.729 | 0.996 | 1.65e+35 | 8230 |
+| [logiteps_bw](logiteps_bw.md) | `default` | 0.499 | 0 | 0.996 | 1.65e+35 | 8230 |
 | [lt](lt.md) | `default` | 0 | 0 | n/a | 0 | 531 |
 | [lt_](lt_.md) | `default` | 0 | 0 | n/a | 0 | 544 |
 | [ltz](ltz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 394 ±6% |
@@ -253,6 +253,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 | Op | Why |
 |----|-----|
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
+| `rdiv_bw/scalar2.0` | TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar' |
+| `rpow_bw/exponent2.0` | TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent' |
 | `softcap` | TT_FATAL @ ttnn/cpp/ttnn/operations/eltwise/unary/device/unary_device_operation.cpp:71: input_tensor.device()->arch() == tt::ARCH::BLACKHOLE |
 
 
