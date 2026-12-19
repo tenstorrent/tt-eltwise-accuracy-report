@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | 0 | 5.877472e-39 | **differ** |
 | `default` | -1.1754944e-38 | -7.9999967e-07 | -7.999996e-07 | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `c40b7c5b150` · ttnn `0.84.0` · run `20261219T024433`_
 
 ![ULP error — xielu default](../../../charts/bh/fp32/xielu_default_ulp.svg)
 

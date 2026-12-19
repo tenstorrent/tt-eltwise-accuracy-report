@@ -84,14 +84,14 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `negative_slope=0.01` | 1.1754944e-38 | 1.1754944e-38 | 1.1754944e-38 | agree |
 | `negative_slope=0.01` | -1.1754944e-38 | 0 | -1.1755e-40 | **differ** |
 | `negative_slope=1.0` | 0 | 0 | 0 | agree |
-| `negative_slope=1.0` | -0 | -0 | -0 | agree |
+| `negative_slope=1.0` | -0 | 0 | -0 | **differ** |
 | `negative_slope=1.0` | inf | inf | inf | agree |
 | `negative_slope=1.0` | -inf | -inf | -inf | agree |
 | `negative_slope=1.0` | nan | nan | nan | agree |
 | `negative_slope=1.0` | 1.1754944e-38 | 1.1754944e-38 | 1.1754944e-38 | agree |
 | `negative_slope=1.0` | -1.1754944e-38 | -1.1754944e-38 | -1.1754944e-38 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `c40b7c5b150` · ttnn `0.84.0` · run `20261219T024433`_
 
 ### `negative_slope=0.0`
 
