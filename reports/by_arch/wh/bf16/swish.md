@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | 0 | 5.877472e-39 | **differ** |
 | `default` | -1.1754944e-38 | 0 | -5.877472e-39 | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on WORMHOLE_B0 · tt-metal `c40b7c5b150` · ttnn `0.84.0` · run `20261219T024451`_
 
 ![ULP error — swish default](../../../charts/wh/bf16/swish_default_ulp.svg)
 
