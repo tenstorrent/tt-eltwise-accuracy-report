@@ -152,7 +152,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `k=4` | 1.1754944e-38 | -inf | -inf | agree |
 | `k=4` | -1.1754944e-38 | inf | inf | agree |
 
-_Measured on WORMHOLE_B0 · tt-metal `c40b7c5b150` · ttnn `0.84.0` · run `20261219T024451`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ### `k=1`
 
