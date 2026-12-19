@@ -77,7 +77,7 @@ _Worst violations — the device output moved against the reference's own direct
 | `default` | 1.1754944e-38 | 0.69140625 | 0.69140625 | agree |
 | `default` | -1.1754944e-38 | 0.69140625 | 0.69140625 | agree |
 
-_Measured on BLACKHOLE · tt-metal `c40b7c5b150` · ttnn `0.84.0` · run `20261219T024433`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ![ULP error — softplus default](../../../charts/bh/bf16/softplus_default_ulp.svg)
 
