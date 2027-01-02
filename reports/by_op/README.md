@@ -60,7 +60,7 @@ Total: 219 ops measured
 | [erfc](erfc/README.md) | unary | [0.854](erfc/README.md) | [2.1e+33](erfc/README.md) | [0.828](erfc/README.md) | [1.1e+33](erfc/README.md) |
 | [erfc_bw](erfc_bw/README.md) | unary_bw | [70.5](erfc_bw/README.md) | [65.5](erfc_bw/README.md) | [70.5](erfc_bw/README.md) | [65.5](erfc_bw/README.md) |
 | [erfinv](erfinv/README.md) | unary | [121](erfinv/README.md) | [7.96e+06](erfinv/README.md) | [121](erfinv/README.md) | [7.96e+06](erfinv/README.md) |
-| [erfinv_bw](erfinv_bw/README.md) | unary_bw | [0.501](erfinv_bw/README.md) | [4.98e+05](erfinv_bw/README.md) | [0.501](erfinv_bw/README.md) | [1.03e+06](erfinv_bw/README.md) |
+| [erfinv_bw](erfinv_bw/README.md) | unary_bw | [0.501](erfinv_bw/README.md) | [4.62e+03](erfinv_bw/README.md) | [0.501](erfinv_bw/README.md) | [1.03e+06](erfinv_bw/README.md) |
 | [exp](exp/README.md) | unary | [0.892](exp/README.md) | [0.866](exp/README.md) | [0.892](exp/README.md) | [0.866](exp/README.md) |
 | [exp2](exp2/README.md) | unary | [0.898](exp2/README.md) | [0.965](exp2/README.md) | [0.898](exp2/README.md) | [0.965](exp2/README.md) |
 | [exp2_bw](exp2_bw/README.md) | unary_bw | [0.5](exp2_bw/README.md) | [1.85](exp2_bw/README.md) | [0.5](exp2_bw/README.md) | [1.85](exp2_bw/README.md) |

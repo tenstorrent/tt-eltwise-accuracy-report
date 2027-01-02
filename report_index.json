@@ -146,44 +146,140 @@
       "bf16": {
         "ci_run": "53237049890",
         "device_arch": "WORMHOLE_B0",
-        "failed": {},
+        "failed": {
+          "rdiv_bw/scalar2.0": "TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar'",
+          "rpow_bw/exponent2.0": "TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent'"
+        },
         "host": "312b06a002e7",
         "ops": [
-          "atan2_bw",
-          "div_bw",
-          "hypot_bw",
-          "ldexp_bw",
-          "logaddexp2_bw",
-          "logaddexp_bw",
-          "max_bw",
-          "min_bw",
-          "mul_bw",
-          "squared_difference_bw",
-          "xlogy_bw"
+          "abs_bw",
+          "acos_bw",
+          "acosh_bw",
+          "asin_bw",
+          "asinh_bw",
+          "atan_bw",
+          "atanh_bw",
+          "celu_bw",
+          "cos_bw",
+          "cosh_bw",
+          "digamma_bw",
+          "elu_bw",
+          "erf_bw",
+          "erfc_bw",
+          "erfinv_bw",
+          "exp2_bw",
+          "exp_bw",
+          "expm1_bw",
+          "gelu_bw",
+          "hardshrink_bw",
+          "hardsigmoid_bw",
+          "hardswish_bw",
+          "hardtanh_bw",
+          "i0_bw",
+          "leaky_relu_bw",
+          "lgamma_bw",
+          "log10_bw",
+          "log1p_bw",
+          "log2_bw",
+          "log_bw",
+          "log_sigmoid_bw",
+          "logit_bw",
+          "logiteps_bw",
+          "multigammaln_bw",
+          "polygamma_bw",
+          "pow_bw",
+          "rdiv_bw",
+          "reciprocal_bw",
+          "relu6_bw",
+          "relu_bw",
+          "rpow_bw",
+          "rsqrt_bw",
+          "selu_bw",
+          "sigmoid_bw",
+          "silu_bw",
+          "sin_bw",
+          "sinh_bw",
+          "softplus_bw",
+          "softshrink_bw",
+          "softsign_bw",
+          "sqrt_bw",
+          "square_bw",
+          "tan_bw",
+          "tanh_bw",
+          "tanhshrink_bw",
+          "threshold_bw"
         ],
-        "run_id": "20270102T025551",
+        "run_id": "20270102T025700",
         "tt_metal_commit": "e92523a8750",
         "ttnn_version": "0.85.0"
       },
       "fp32": {
         "ci_run": "53237049890",
         "device_arch": "WORMHOLE_B0",
-        "failed": {},
+        "failed": {
+          "rdiv_bw/scalar2.0": "TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar'",
+          "rpow_bw/exponent2.0": "TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent'"
+        },
         "host": "312b06a002e7",
         "ops": [
-          "atan2_bw",
-          "div_bw",
-          "hypot_bw",
-          "ldexp_bw",
-          "logaddexp2_bw",
-          "logaddexp_bw",
-          "max_bw",
-          "min_bw",
-          "mul_bw",
-          "squared_difference_bw",
-          "xlogy_bw"
+          "abs_bw",
+          "acos_bw",
+          "acosh_bw",
+          "asin_bw",
+          "asinh_bw",
+          "atan_bw",
+          "atanh_bw",
+          "celu_bw",
+          "cos_bw",
+          "cosh_bw",
+          "digamma_bw",
+          "elu_bw",
+          "erf_bw",
+          "erfc_bw",
+          "erfinv_bw",
+          "exp2_bw",
+          "exp_bw",
+          "expm1_bw",
+          "gelu_bw",
+          "hardshrink_bw",
+          "hardsigmoid_bw",
+          "hardswish_bw",
+          "hardtanh_bw",
+          "i0_bw",
+          "leaky_relu_bw",
+          "lgamma_bw",
+          "log10_bw",
+          "log1p_bw",
+          "log2_bw",
+          "log_bw",
+          "log_sigmoid_bw",
+          "logit_bw",
+          "logiteps_bw",
+          "multigammaln_bw",
+          "polygamma_bw",
+          "pow_bw",
+          "rdiv_bw",
+          "reciprocal_bw",
+          "relu6_bw",
+          "relu_bw",
+          "rpow_bw",
+          "rsqrt_bw",
+          "selu_bw",
+          "sigmoid_bw",
+          "silu_bw",
+          "sin_bw",
+          "sinh_bw",
+          "softplus_bw",
+          "softshrink_bw",
+          "softsign_bw",
+          "sqrt_bw",
+          "square_bw",
+          "tan_bw",
+          "tanh_bw",
+          "tanhshrink_bw",
+          "threshold_bw"
         ],
-        "run_id": "20270102T025551",
+        "run_id": "20270102T025700",
         "tt_metal_commit": "e92523a8750",
         "ttnn_version": "0.85.0"
       }
@@ -103856,138 +103952,102 @@
       },
       "erfinv_bw": {
         "default": {
-          "bias_ulp": "829",
-          "bits_median": "20.9",
-          "bits_worst": "5.07",
+          "bias_ulp": "5.64",
+          "bits_median": "22.9",
+          "bits_worst": "11.8",
           "defects": 0,
-          "exact_frac": "0.908",
-          "max_abs": "243",
-          "max_rel": "0.0297",
-          "max_ulp": "4.98e+05",
-          "mean_ulp": "1.32e+03",
-          "median_rel": "5.04e-07",
+          "exact_frac": "0.914",
+          "max_abs": "18",
+          "max_rel": "0.000277",
+          "max_ulp": "4.62e+03",
+          "mean_ulp": "13.8",
+          "median_rel": "1.27e-07",
           "min_ulp": "0.00404",
           "monotonic": {
             "pairs": 32254,
-            "rate": "0.000186",
-            "top": [
-              {
-                "dy": "4e-07",
-                "x_from": "-0.00582622",
-                "x_to": "-0.005790304",
-                "y_from": "0.8862502",
-                "y_to": "0.8862506"
-              },
-              {
-                "dy": "4e-07",
-                "x_from": "-0.003463745",
-                "x_to": "-0.0034332275",
-                "y_from": "0.886235",
-                "y_to": "0.8862354"
-              },
-              {
-                "dy": "4e-07",
-                "x_from": "0.0034332275",
-                "x_to": "0.003463745",
-                "y_from": "0.8862354",
-                "y_to": "0.886235"
-              },
-              {
-                "dy": "4e-07",
-                "x_from": "0.005790304",
-                "x_to": "0.00582622",
-                "y_from": "0.8862506",
-                "y_to": "0.8862502"
-              },
-              {
-                "dy": "4e-07",
-                "x_from": "-0.016002854",
-                "x_to": "-0.015989814",
-                "y_from": "0.8864049",
-                "y_to": "0.8864053"
-              }
-            ],
-            "violations": 6,
-            "worst_dy": "4e-07"
+            "rate": "0",
+            "top": [],
+            "violations": 0,
+            "worst_dy": "0"
           },
           "n_inputs": 32256,
           "nonfinite": {},
           "offenders": [
             {
-              "ulp": "4.98e+05",
-              "x": "0.99998075",
-              "y": "7942.346",
-              "y_ref": "8185.7505"
+              "ulp": "4.62e+03",
+              "x": "0.9999978",
+              "y": "65028.273",
+              "y_ref": "65046.31"
             },
             {
-              "ulp": "4.98e+05",
-              "x": "-0.99998075",
-              "y": "7942.346",
-              "y_ref": "8185.7505"
+              "ulp": "4.62e+03",
+              "x": "-0.9999978",
+              "y": "65028.273",
+              "y_ref": "65046.31"
             },
             {
-              "ulp": "2.04e+05",
-              "x": "0.9960937",
-              "y": "56.19913",
-              "y_ref": "56.977036"
+              "ulp": "661",
+              "x": "0.99259263",
+              "y": "31.975584",
+              "y_ref": "31.974323"
             },
             {
-              "ulp": "2.04e+05",
-              "x": "-0.9960937",
-              "y": "56.19913",
-              "y_ref": "56.977036"
+              "ulp": "661",
+              "x": "-0.99259263",
+              "y": "31.975584",
+              "y_ref": "31.974323"
             },
             {
-              "ulp": "1.59e+05",
-              "x": "0.99218744",
-              "y": "30.181248",
-              "y_ref": "30.483648"
+              "ulp": "637",
+              "x": "0.9921665",
+              "y": "30.411915",
+              "y_ref": "30.4107"
             },
             {
-              "ulp": "1.59e+05",
-              "x": "-0.99218744",
-              "y": "30.181248",
-              "y_ref": "30.483648"
+              "ulp": "637",
+              "x": "-0.9921665",
+              "y": "30.411915",
+              "y_ref": "30.4107"
             },
             {
-              "ulp": "1.05e+05",
-              "x": "0.98385084",
-              "y": "15.89867",
-              "y_ref": "15.998542"
+              "ulp": "494",
+              "x": "0.983823",
+              "y": "15.974815",
+              "y_ref": "15.974344"
             },
             {
-              "ulp": "1.05e+05",
-              "x": "-0.98385084",
-              "y": "15.89867",
-              "y_ref": "15.998542"
+              "ulp": "494",
+              "x": "-0.983823",
+              "y": "15.974815",
+              "y_ref": "15.974344"
             },
             {
-              "ulp": "8.34e+04",
-              "x": "0.9882117",
-              "y": "20.965471",
-              "y_ref": "21.124516"
+              "ulp": "417",
+              "x": "0.98827964",
+              "y": "21.233904",
+              "y_ref": "21.233109"
             },
             {
-              "ulp": "8.34e+04",
-              "x": "-0.9882117",
-              "y": "20.965471",
-              "y_ref": "21.124516"
+              "ulp": "417",
+              "x": "-0.98827964",
+              "y": "21.233904",
+              "y_ref": "21.233109"
             }
           ],
           "outcomes": {
-            "exact": 29280,
-            "faithful": 174,
-            "inexact": 2802
+            "exact": 29486,
+            "faithful": 306,
+            "inexact": 2464
           },
           "p50_ulp": "0.447",
-          "p95_ulp": "6.08",
-          "p99_ulp": "1.03e+03",
+          "p95_ulp": "1.82",
+          "p99_ulp": "7.2",
           "perf": {
             "host": "312b06a002e7",
             "melem_per_s": 1086.6,
             "us_median": 15439.986
           },
-          "rounded_frac": "0.914",
+          "rounded_frac": "0.934",
           "specials": [
             {
               "agree": true,
@@ -104032,10 +104092,10 @@
               "y_ref": "0.88622695"
             }
           ],
-          "ulp_clipped": 332,
+          "ulp_clipped": 2,
           "unflushed": 0,
-          "usable_to": "0.000456",
-          "verdict": "accurate to |x| <= 0.000456"
+          "usable_to": "0.0379",
+          "verdict": "accurate to |x| <= 0.0379"
         }
       },
       "exp": {

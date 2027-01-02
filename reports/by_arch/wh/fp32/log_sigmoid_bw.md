@@ -81,7 +81,7 @@ _Worst violations — the device output moved against the reference's own direct
 | `default` | 1.1754944e-38 | 0.5 | 0.5 | agree |
 | `default` | -1.1754944e-38 | 0.5 | 0.5 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on WORMHOLE_B0 · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025700`_
 
 ![ULP error — log_sigmoid_bw default](../../../charts/wh/fp32/log_sigmoid_bw_default_ulp.svg)
 
