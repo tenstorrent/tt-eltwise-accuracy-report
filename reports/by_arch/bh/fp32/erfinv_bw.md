@@ -81,7 +81,7 @@ _Worst violations — the device output moved against the reference's own direct
 | `default` | 1.1754944e-38 | 0.88622695 | 0.88622695 | agree |
 | `default` | -1.1754944e-38 | 0.88622695 | 0.88622695 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025747`_
 
 ![ULP error — erfinv_bw default](../../../charts/bh/fp32/erfinv_bw_default_ulp.svg)
 

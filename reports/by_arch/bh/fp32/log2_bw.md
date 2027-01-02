@@ -90,7 +90,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | inf | 1.2273092e+38 | **differ** |
 | `default` | -1.1754944e-38 | -inf | -1.2273092e+38 | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025747`_
 
 ![ULP error — log2_bw default](../../../charts/bh/fp32/log2_bw_default_ulp.svg)
 

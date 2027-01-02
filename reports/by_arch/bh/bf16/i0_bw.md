@@ -71,7 +71,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | 0 | 5.877472e-39 | **differ** |
 | `default` | -1.1754944e-38 | 0 | -5.877472e-39 | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025747`_
 
 ![ULP error — i0_bw default](../../../charts/bh/bf16/i0_bw_default_ulp.svg)
 
