@@ -96,7 +96,7 @@ _Worst violations — the device output moved against the reference's own direct
 | `default` | 1.1754944e-38 | 6680418 | -8.507059e+37 | **differ** |
 | `default` | -1.1754944e-38 | 6680418 | 8.507059e+37 | **differ** |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025911`_
 
 ![ULP error — digamma default](../../../charts/bh/fp32/digamma_default_ulp.svg)
 
