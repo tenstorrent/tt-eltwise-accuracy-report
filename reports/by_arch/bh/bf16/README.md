@@ -118,7 +118,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 |  | `negative_slope=0.01` | 0.96 | 0.741 | 3.39e+38 | 1.99e+34 | 193 ±1010% |
 |  | `negative_slope=1.0` | 0 | 0 | 3.39e+38 | 0 | 192 |
 | [leaky_relu_bw](leaky_relu_bw.md) | `default` | 0.16 | 0 | 3.39e+38 | 9.77e-06 | 883 |
-| [lerp](lerp.md) | `default` | 1.77e+03 ⚠ | 39.9 | n/a | 6.65e+35 | 328 ±58% |
+| [lerp](lerp.md) | `default` | 3.24e+04 ⚠ | 82 | n/a | 6.65e+35 | 328 ±58% |
 | [lerp_bw](lerp_bw.md) | `default` | 0.506 | 0.506 | n/a | 0.00395 | 1267 |
 | [lez](lez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 194 |
 | [lgamma](lgamma.md) | `default` | 324 | 0.846 | 0.412 | 7.5e+35 | 837 |
