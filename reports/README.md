@@ -22,24 +22,22 @@ Charts show ULP (units in last place) error across the full input range.
 | Metric | Count |
 |--------|-------|
 | Architectures measured | 2 |
-| Unique ops measured | 208 |
-| Blackhole (BH) bfloat16 ops | 208 |
-| Blackhole (BH) float32 ops | 207 |
-| Wormhole (WH) bfloat16 ops | 207 |
-| Wormhole (WH) float32 ops | 207 |
+| Unique ops measured | 193 |
+| Blackhole (BH) bfloat16 ops | 192 |
+| Blackhole (BH) float32 ops | 191 |
+| Wormhole (WH) bfloat16 ops | 192 |
+| Wormhole (WH) float32 ops | 192 |
 
 ---
 
 ## Returning inf or zero where a value exists
 
-115 variants across 39 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
+114 variants across 39 ops. These carry no ULP — the reference is a number the dtype can hold and the device returned `inf` or `0`, so every accuracy figure beside them excludes the point. Worst share first.
 
 | Op | Parameters | Where | Points | Share |
 |---|---|---|---|---|
 | [`erfinv`](by_op/erfinv/README.md) | `default` | bh bf16 | 29,424 of 32,256 | 91.2% |
-| [`erfinv`](by_op/erfinv/README.md) | `default` | wh bf16 | 29,424 of 32,256 | 91.2% |
 | [`erfinv`](by_op/erfinv/README.md) | `default` | bh fp32 | 29,420 of 32,256 | 91.2% |
-| [`erfinv`](by_op/erfinv/README.md) | `default` | wh fp32 | 29,420 of 32,256 | 91.2% |
 | [`i1`](by_op/i1/README.md) | `default` | bh bf16 | 31,120 of 65,024 | 47.9% |
 | [`i1`](by_op/i1/README.md) | `default` | wh bf16 | 31,120 of 65,024 | 47.9% |
 | [`tan_bw`](by_op/tan_bw/README.md) | `default` | bh bf16 | 22,782 of 65,024 | 35.0% |
@@ -117,6 +115,7 @@ Charts show ULP (units in last place) error across the full input range.
 | [`swish`](by_op/swish/README.md) | `default` | wh fp32 | 9 of 65,024 | 0.0% |
 | [`atanh`](by_op/atanh/README.md) | `default` | bh bf16 | 2 of 32,256 | 0.0% |
 | [`atanh`](by_op/atanh/README.md) | `default` | wh bf16 | 2 of 32,256 | 0.0% |
+| [`erfinv`](by_op/erfinv/README.md) | `default` | wh bf16 | 2 of 32,256 | 0.0% |
 | [`asin`](by_op/asin/README.md) | `default` | bh bf16 | 2 of 32,258 | 0.0% |
 | [`atan_bw`](by_op/atan_bw/README.md) | `default` | bh bf16 | 2 of 48,386 | 0.0% |
 | [`atan_bw`](by_op/atan_bw/README.md) | `default` | bh fp32 | 2 of 48,386 | 0.0% |

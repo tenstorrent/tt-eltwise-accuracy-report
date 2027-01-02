@@ -76,7 +76,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `min=1.0,max=-1.0` | 1.1754944e-38 | -1 | -1 | agree |
 | `min=1.0,max=-1.0` | -1.1754944e-38 | -1 | -1 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on WORMHOLE_B0 · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025847`_
 
 ### `min=-1.0,max=1.0`
 

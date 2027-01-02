@@ -66,7 +66,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `threshold=0.5,value=0.0` | 1.1754944e-38 | 0 | 0 | agree |
 | `threshold=0.5,value=0.0` | -1.1754944e-38 | 0 | 0 | agree |
 
-> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
+_Measured on WORMHOLE_B0 · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025847`_
 
 ### `threshold=0.0,value=1.0`
 
