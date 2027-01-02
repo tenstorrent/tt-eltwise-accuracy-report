@@ -16,8 +16,8 @@ is only comparable to another taken on the same host, which the "Measured agains
 |---|---|---|---|---|
 | bh | bf16 | `e92523a8750` | 0.85.0 | 66444ba711c0 |
 | bh | fp32 | `e92523a8750` | 0.85.0 | 66444ba711c0 |
-| wh | bf16 | `c40b7c5b150` | 0.84.0 | 312b06a002e7 |
-| wh | fp32 | `c40b7c5b150` | 0.84.0 | 312b06a002e7 |
+| wh | bf16 | `e92523a8750` | 0.85.0 | 312b06a002e7 |
+| wh | fp32 | `e92523a8750` | 0.85.0 | 312b06a002e7 |
 
 **Status: in force.** The committed `report_index.json` carries `max_ulp`, `mean_ulp`,
 `usable_to`, `max_abs`, `ulp_clipped`, `n_inputs`, `outcomes`, `specials`, `defects`,
