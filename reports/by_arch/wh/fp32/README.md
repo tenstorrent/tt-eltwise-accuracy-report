@@ -29,6 +29,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [atan_bw](atan_bw.md) | `default` | 2.8 | 1.23 | 1.01 | 1.13e-07 | 2569 |
 | [atanh](atanh.md) | `default` | 3.11 | 1.55 | 4.28e-07 | 1.61e-07 | 1313 ±6% |
 | [atanh_bw](atanh_bw.md) | `default` | 2.05e+03 ⚠ | 1.55 | 0.678 | 0.25 | 16361 ±16% |
+| [bias_gelu](bias_gelu.md) | `default` | 1.22e+08 ⚠ | 1.48e+07 | n/a | 1.01e+31 | 978 |
 | [bias_gelu_](bias_gelu_.md) | `default` | 1.22e+08 ⚠ | 1.48e+07 | n/a | 1.01e+31 | 1004 |
 | [cbrt](cbrt.md) | `default` | 2.55 | 1.76 | 2.26e-38 | 1.2e+06 | 840 |
 | [ceil](ceil.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 777 |
@@ -56,6 +57,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [divide_](divide_.md) | `default` | 0.9 | 0.789 | n/a | 1.75e+31 | 1018 |
 | [elu](elu.md) | `default` | 1.36 | 0.799 | 3.39e+38 | 4.68e-08 | 949 |
 | [elu_bw](elu_bw.md) | `default` | 0.866 | 0.578 | 3.39e+38 | 4.31e-08 | 5462 |
+| [eq](eq.md) | `default` | 0 | 0 | n/a | 0 | 987 |
 | [eq_](eq_.md) | `default` | 0 | 0 | n/a | 0 | 1016 |
 | [eqz](eqz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 770 |
 | [erf](erf.md) | `default` | 6.48 | 1.35 | 0.000334 | 4.77e-07 | 1233 |
@@ -75,11 +77,13 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [floor_div](floor_div.md) | `default` | 4.19e+06 ⚠ | 1.7e+03 | n/a | 1 | 4806 |
 | [fmod](fmod.md) | `default` | 1.43e+45 ⚠ | 1.86e+41 | n/a | 4.06e+31 | 1011 |
 | [frac](frac.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 765 |
+| [ge](ge.md) | `default` | 0 | 0 | n/a | 0 | 982 |
 | [ge_](ge_.md) | `default` | 0 | 0 | n/a | 0 | 1026 ±5% |
 | [gelu](gelu.md) | `default` | 1.51e+08 ⚠ | 1.55e+05 | 0.253 | 2.86e-06 | 1381 ±8% |
 |  | `fast_approx` | 7.45e+40 ⚠ | 1.18e+39 | 2.33e-38 | 0.0234 | 774 |
 | [gelu_bw](gelu_bw.md) | `default` | 1.47e+08 ⚠ | 2.3e+04 | 0.0298 | 0.00751 | 2082 |
 | [gez](gez.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 778 |
+| [gt](gt.md) | `default` | 0 | 0 | n/a | 0 | 991 |
 | [gt_](gt_.md) | `default` | 0 | 0 | n/a | 0 | 1006 ±5% |
 | [gtz](gtz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 768 |
 | [hardmish](hardmish.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 766 |
@@ -106,7 +110,9 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [isneginf](isneginf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 767 |
 | [isposinf](isposinf.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 787 ±6% |
 | [l1_loss](l1_loss.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 986 |
+| [ldexp](ldexp.md) | `default` | 1.92 | 1.52 | n/a | 3.77e+31 | 999 |
 | [ldexp_](ldexp_.md) | `default` | 1.92 | 1.52 | n/a | 3.77e+31 | 1014 |
+| [le](le.md) | `default` | 0 | 0 | n/a | 0 | 987 |
 | [le_](le_.md) | `default` | 0 | 0 | n/a | 0 | 1002 |
 | [leaky_relu](leaky_relu.md) | `negative_slope=0.0` | 0 | 0 | 3.39e+38 | 0 | 773 ±6% |
 |  | `negative_slope=0.01` | 0.84 | 0.747 | 3.39e+38 | 2.28e+29 | 771 |
@@ -126,25 +132,33 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [log_bw](log_bw.md) | `default` | 0.892 | 0.714 | 8.51e+37 | 4.52e+30 | 7820 |
 | [log_sigmoid](log_sigmoid.md) | `default` | 4.4e+05 ⚠ | 1.82e+04 | nowhere | 0.0181 | 1095 |
 | [log_sigmoid_bw](log_sigmoid_bw.md) | `default` | 2.95 | 1.28 | 0.00164 | 8.99e-08 | 11491 |
+| [logaddexp](logaddexp.md) | `default` | 8e+06 ⚠ | 9.77e+04 | n/a | 1 | 1486 |
+| [logaddexp2](logaddexp2.md) | `default` | 1.06e+07 ⚠ | 1.22e+05 | n/a | 1 | 1314 ±149% |
 | [logaddexp2_](logaddexp2_.md) | `default` | 1.06e+07 ⚠ | 1.22e+05 | n/a | 1 | 1305 ±6% |
 | [logaddexp_](logaddexp_.md) | `default` | 8e+06 ⚠ | 9.77e+04 | n/a | 1 | 1490 |
+| [logical_and](logical_and.md) | `default` | 0 | 0 | n/a | 0 | 1043 ±84% |
 | [logical_and_](logical_and_.md) | `default` | 0 | 0 | n/a | 0 | 1026 ±6% |
 | [logical_not](logical_not.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 775 ±6% |
 | [logical_not_](logical_not_.md) | `default` | 0 | 0 | 1 | 0 | 770 |
+| [logical_or](logical_or.md) | `default` | 0 | 0 | n/a | 0 | 1007 |
 | [logical_or_](logical_or_.md) | `default` | 0 | 0 | n/a | 0 | 1018 |
 | [logical_xor_](logical_xor_.md) | `default` | 0 | 0 | n/a | 0 | 1022 |
 | [logit](logit.md) | `default` | 4.19e+06 ⚠ | 261 | 0.266 | 4.53e-06 | 1057 |
 | [logit_bw](logit_bw.md) | `default` | 2.36 | 0.839 | 2.98e-08 | 4.52e+30 | 13834 |
 | [logiteps_bw](logiteps_bw.md) | `default` | 2.36 | 0.839 | 2.98e-08 | 4.52e+30 | 16461 |
+| [lt](lt.md) | `default` | 0 | 0 | n/a | 0 | 987 |
 | [lt_](lt_.md) | `default` | 0 | 0 | n/a | 0 | 1004 ±6% |
 | [ltz](ltz.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 769 |
 | [mac](mac.md) | `default` | 4.22e+06 ⚠ | 7.31e+05 | n/a | 3.8e+30 | 1342 |
+| [maximum](maximum.md) | `default` | 0 | 0 | n/a | 0 | 984 |
+| [minimum](minimum.md) | `default` | 0 | 0 | n/a | 0 | 990 |
 | [mish](mish.md) | `default` | 7 | 2.49 | 8.61e-06 | 1.91e-06 | 1216 ±6% |
 | [mse_loss](mse_loss.md) | `default` | 1.91 | 1.78 | n/a | 3.01e+31 | 997 ±8% |
 | [multigammaln](multigammaln.md) | `default` | 3.51e+07 ⚠ | 9.16e+03 | 5.59e-17 | 3.19e+31 | 20810 |
 | [multigammaln_bw](multigammaln_bw.md) | `default` | 1.36e+15 ⚠ | 2.04e+11 | 5.55e-17 | 2.36e+16 | 20183 |
 | [multiply](multiply.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 989 |
 | [multiply_](multiply_.md) | `default` | 0.5 | 0 | n/a | 1.01e+31 | 1001 |
+| [ne](ne.md) | `default` | 0 | 0 | n/a | 0 | 997 ±10% |
 | [ne_](ne_.md) | `default` | 0 | 0 | n/a | 0 | 1002 |
 | [neg](neg.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 774 |
 | [nextafter](nextafter.md) | `default` | 1 | 1 | n/a | 2.03e+31 | 6130 ±14% |
@@ -169,6 +183,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 |  | `upper_limit=6.0` | 0 | 0 | 3.39e+38 | 0 | 769 |
 | [relu_min](relu_min.md) | `lower_limit=0.0` | 0 | 0 | 3.39e+38 | 0 | 770 |
 |  | `lower_limit=1.0` | 0 | 0 | 3.39e+38 | 0 | 765 ±16% |
+| [remainder](remainder.md) | `default` | 1.43e+45 ⚠ | 1.69e+41 | n/a | 4.06e+31 | 1011 |
 | [round](round.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 773 ±52% |
 | [rpow](rpow.md) | `exponent=0.5` | 0.8 | 0.576 | 3.39e+38 | 1.57e+31 | 1834 |
 |  | `exponent=1.0` | 0 | 0 | 3.39e+38 | 0 | 1831 |
@@ -218,6 +233,7 @@ _Accurate to \|x\|: the largest \|x\| within 2 ULP. `n/a` for ops of more than o
 | [trunc](trunc.md) | `default` | 0 | 0 | 3.39e+38 | 0 | 768 |
 | [where](where.md) | `default` | 0 | 0 | n/a | 0 | 1348 ±6% |
 | [xielu](xielu.md) | `default` | 1.08e+07 ⚠ | 256 | 1.71e-13 | 2.37e+31 | 1412 ±8% |
+| [xlogy](xlogy.md) | `default` | 2.39e+06 ⚠ | 1.68e+06 | n/a | 1.32e+35 | 992 |
 
 ## Not measurable on Wormhole (WH), float32
 
@@ -226,8 +242,6 @@ In scope, but produced no data — each with the reason recorded when it was pro
 | Op | Why |
 |----|-----|
 | `bias_gelu_bw` | crashed the process while probing — see the run log |
-| `rdiv_bw/scalar2.0` | TypeError: _golden_function_rdiv_bw() missing 1 required positional argument: 'scalar' |
-| `rpow_bw/exponent2.0` | TypeError: _golden_function_rpow_bw() missing 1 required positional argument: 'exponent' |
 | `softcap` | TT_FATAL @ ttnn/cpp/ttnn/operations/eltwise/unary/device/unary_device_operation.cpp:71: input_tensor.device()->arch() == tt::ARCH::BLACKHOLE |
 
 
@@ -314,6 +328,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [atanh_bw](atanh_bw.md)
 
 ![atanh_bw default](../../../charts/wh/fp32/atanh_bw_default_ulp.svg)
+
+### [bias_gelu](bias_gelu.md)
+
+![bias_gelu default](../../../charts/wh/fp32/bias_gelu_default_ulp.svg)
 
 ### [bias_gelu_](bias_gelu_.md)
 
@@ -415,6 +433,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![elu_bw default](../../../charts/wh/fp32/elu_bw_default_ulp.svg)
 
+### [eq](eq.md)
+
+![eq default](../../../charts/wh/fp32/eq_default_ulp.svg)
+
 ### [eq_](eq_.md)
 
 ![eq_ default](../../../charts/wh/fp32/eq__default_ulp.svg)
@@ -489,6 +511,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![frac default](../../../charts/wh/fp32/frac_default_ulp.svg)
 
+### [ge](ge.md)
+
+![ge default](../../../charts/wh/fp32/ge_default_ulp.svg)
+
 ### [ge_](ge_.md)
 
 ![ge_ default](../../../charts/wh/fp32/ge__default_ulp.svg)
@@ -506,6 +532,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [gez](gez.md)
 
 ![gez default](../../../charts/wh/fp32/gez_default_ulp.svg)
+
+### [gt](gt.md)
+
+![gt default](../../../charts/wh/fp32/gt_default_ulp.svg)
 
 ### [gt_](gt_.md)
 
@@ -607,9 +637,17 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![l1_loss default](../../../charts/wh/fp32/l1_loss_default_ulp.svg)
 
+### [ldexp](ldexp.md)
+
+![ldexp default](../../../charts/wh/fp32/ldexp_default_ulp.svg)
+
 ### [ldexp_](ldexp_.md)
 
 ![ldexp_ default](../../../charts/wh/fp32/ldexp__default_ulp.svg)
+
+### [le](le.md)
+
+![le default](../../../charts/wh/fp32/le_default_ulp.svg)
 
 ### [le_](le_.md)
 
@@ -683,6 +721,14 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![log_sigmoid_bw default](../../../charts/wh/fp32/log_sigmoid_bw_default_ulp.svg)
 
+### [logaddexp](logaddexp.md)
+
+![logaddexp default](../../../charts/wh/fp32/logaddexp_default_ulp.svg)
+
+### [logaddexp2](logaddexp2.md)
+
+![logaddexp2 default](../../../charts/wh/fp32/logaddexp2_default_ulp.svg)
+
 ### [logaddexp2_](logaddexp2_.md)
 
 ![logaddexp2_ default](../../../charts/wh/fp32/logaddexp2__default_ulp.svg)
@@ -690,6 +736,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [logaddexp_](logaddexp_.md)
 
 ![logaddexp_ default](../../../charts/wh/fp32/logaddexp__default_ulp.svg)
+
+### [logical_and](logical_and.md)
+
+![logical_and default](../../../charts/wh/fp32/logical_and_default_ulp.svg)
 
 ### [logical_and_](logical_and_.md)
 
@@ -702,6 +752,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [logical_not_](logical_not_.md)
 
 ![logical_not_ default](../../../charts/wh/fp32/logical_not__default_ulp.svg)
+
+### [logical_or](logical_or.md)
+
+![logical_or default](../../../charts/wh/fp32/logical_or_default_ulp.svg)
 
 ### [logical_or_](logical_or_.md)
 
@@ -723,6 +777,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 
 ![logiteps_bw default](../../../charts/wh/fp32/logiteps_bw_default_ulp.svg)
 
+### [lt](lt.md)
+
+![lt default](../../../charts/wh/fp32/lt_default_ulp.svg)
+
 ### [lt_](lt_.md)
 
 ![lt_ default](../../../charts/wh/fp32/lt__default_ulp.svg)
@@ -734,6 +792,14 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [mac](mac.md)
 
 ![mac default](../../../charts/wh/fp32/mac_default_ulp.svg)
+
+### [maximum](maximum.md)
+
+![maximum default](../../../charts/wh/fp32/maximum_default_ulp.svg)
+
+### [minimum](minimum.md)
+
+![minimum default](../../../charts/wh/fp32/minimum_default_ulp.svg)
 
 ### [mish](mish.md)
 
@@ -758,6 +824,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [multiply_](multiply_.md)
 
 ![multiply_ default](../../../charts/wh/fp32/multiply__default_ulp.svg)
+
+### [ne](ne.md)
+
+![ne default](../../../charts/wh/fp32/ne_default_ulp.svg)
 
 ### [ne_](ne_.md)
 
@@ -844,6 +914,10 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ![relu_min lower_limit=0.0](../../../charts/wh/fp32/relu_min_lower_limit0.0_ulp.svg)
 
 ![relu_min lower_limit=1.0](../../../charts/wh/fp32/relu_min_lower_limit1.0_ulp.svg)
+
+### [remainder](remainder.md)
+
+![remainder default](../../../charts/wh/fp32/remainder_default_ulp.svg)
 
 ### [round](round.md)
 
@@ -1034,4 +1108,8 @@ In scope, but produced no data — each with the reason recorded when it was pro
 ### [xielu](xielu.md)
 
 ![xielu default](../../../charts/wh/fp32/xielu_default_ulp.svg)
+
+### [xlogy](xlogy.md)
+
+![xlogy default](../../../charts/wh/fp32/xlogy_default_ulp.svg)
 
