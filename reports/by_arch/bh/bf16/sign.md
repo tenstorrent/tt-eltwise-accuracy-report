@@ -56,7 +56,7 @@ _Checked only where the reference is itself ordered, and never across a disconti
 | `default` | 1.1754944e-38 | 1 | 1 | agree |
 | `default` | -1.1754944e-38 | -1 | -1 | agree |
 
-_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025911`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ![ULP error — sign default](../../../charts/bh/bf16/sign_default_ulp.svg)
 

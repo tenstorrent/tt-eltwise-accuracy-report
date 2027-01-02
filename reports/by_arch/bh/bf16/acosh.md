@@ -81,7 +81,7 @@ _Worst violations — the device output moved against the reference's own direct
 | `default` | 1.1754944e-38 | inf | nan | **differ** |
 | `default` | -1.1754944e-38 | inf | nan | **differ** |
 
-_Measured on BLACKHOLE · tt-metal `e92523a8750` · ttnn `0.85.0` · run `20270102T025911`_
+> **Provenance unknown.** These figures predate run tracking. Re-measure to attribute them.
 
 ![ULP error — acosh default](../../../charts/bh/bf16/acosh_default_ulp.svg)
 
